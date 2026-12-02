@@ -524,6 +524,11 @@
 "name": "American Drive Acquisition Company Warrant",
 "sector": "Financials"
 },
+"ADAG": {
+"industry": "Healthcare",
+"name": "Adagene Inc ADR",
+"sector": "Healthcare"
+},
 "ADAM": {
 "industry": "Software",
 "name": "Adamas Trust Inc. Common Stock",
@@ -12137,6 +12142,11 @@
 "name": "EyePoint, Inc.",
 "sector": "Health Care"
 },
+"EZGO": {
+"industry": "Consumer Cyclical",
+"name": "EZGO Technologies Ltd",
+"sector": "Consumer Cyclical"
+},
 "EZPW": {
 "industry": "Consumer Finance",
 "name": "EZCORP, Inc.",
@@ -16665,6 +16675,11 @@
 "HWM": {
 "industry": "Machinery",
 "name": "Howmet Aerospace Inc.",
+"sector": "Industrials"
+},
+"HXHX": {
+"industry": "Industrials",
+"name": "Haoxin Holdings Ltd",
 "sector": "Industrials"
 },
 "HXL": {
@@ -23616,6 +23631,11 @@
 "industry": "Equity Real Estate Investment Trusts (REITs)",
 "name": "Net Lease Office Properties Common Shares of Beneficial Interest",
 "sector": "Real Estate"
+},
+"NLST": {
+"industry": "Technology",
+"name": "Netlist Inc",
+"sector": "Technology"
 },
 "NLY": {
 "industry": "Equity Real Estate Investment Trusts (REITs)",
@@ -34391,6 +34411,11 @@
 "name": "TWFG Inc. Class A Common Stock",
 "sector": "Financials"
 },
+"TWG": {
+"industry": "Consumer Defensive",
+"name": "Top Wealth Group Holding Ltd",
+"sector": "Consumer Defensive"
+},
 "TWI": {
 "industry": "Machinery",
 "name": "Titan International, Inc.",
@@ -34715,6 +34740,11 @@
 "industry": "IT Services",
 "name": "Unisys Corporation",
 "sector": "Information Technology"
+},
+"UK": {
+"industry": "Real Estate",
+"name": "Ucommune International Ltd",
+"sector": "Real Estate"
 },
 "UL": {
 "industry": "Household & Personal Products",
