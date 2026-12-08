@@ -229,6 +229,11 @@
 "name": "American Bitcoin Corp. Class A Common Stock",
 "sector": "Information Technology"
 },
+"ABTS": {
+"industry": "Financial",
+"name": "Abits Group Inc",
+"sector": "Financial"
+},
 "ABUS": {
 "industry": "Biotechnology",
 "name": "Arbutus Biopharma Corporation",
@@ -16942,6 +16947,11 @@
 "name": "ImmuCell Corporation",
 "sector": "Health Care"
 },
+"ICCM": {
+"industry": "Healthcare",
+"name": "Icecure Medical Ltd",
+"sector": "Healthcare"
+},
 "ICE": {
 "industry": "Capital Markets",
 "name": "Intercontinental Exchange, Inc.",
@@ -29502,6 +29512,11 @@
 "industry": "Insurance",
 "name": "Ryan Specialty Holdings Inc. Class A Common Stock",
 "sector": "Financials"
+},
+"RYDE": {
+"industry": "Technology",
+"name": "Ryde Group Ltd",
+"sector": "Technology"
 },
 "RYM": {
 "industry": "Food & Staples Retailing",
