@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-09 07:17 UTC",
-  "universe_size": 6380,
-  "liquid_size": 2546,
-  "qualified_size": 89,
-  "entry_count": 89,
+  "updated_at": "2026-12-10 10:54 UTC",
+  "universe_size": 6383,
+  "liquid_size": 2557,
+  "qualified_size": 62,
+  "entry_count": 62,
   "active_count": 0,
   "logic": "Stage2=weekly close>12w high & >30wSMA; Entry=FIRST day of stage2 run only (today true, yesterday false, run_len=1)",
   "filters": {
@@ -16,18 +16,29 @@
   "industries": [
     {
       "name": "Hotel REITs",
-      "score": 87,
+      "score": 85,
       "label": "強い",
       "leaders": [
         "APLE",
         "INN",
-        "CLDT"
+        "XHR"
       ],
       "count": 12
     },
     {
+      "name": "Personal Care",
+      "score": 81,
+      "label": "強い",
+      "leaders": [
+        "SLSN",
+        "COTY",
+        "HLF"
+      ],
+      "count": 8
+    },
+    {
       "name": "Household Products",
-      "score": 82,
+      "score": 80,
       "label": "強い",
       "leaders": [
         "ENR",
@@ -48,8 +59,30 @@
       "count": 6
     },
     {
-      "name": "Life Science Tools",
+      "name": "Insurance Brokers",
+      "score": 79,
+      "label": "普通",
+      "leaders": [
+        "XHG",
+        "WTW",
+        "AON"
+      ],
+      "count": 4
+    },
+    {
+      "name": "Travel Services",
       "score": 78,
+      "label": "普通",
+      "leaders": [
+        "VIK",
+        "TCOM",
+        "MMYT"
+      ],
+      "count": 3
+    },
+    {
+      "name": "Life Science Tools",
+      "score": 76,
       "label": "普通",
       "leaders": [
         "AZTA",
@@ -60,62 +93,28 @@
     },
     {
       "name": "Beverages",
-      "score": 77,
+      "score": 76,
       "label": "普通",
       "leaders": [
         "CELH",
         "STZ",
-        "PRMB"
+        "COCO"
       ],
       "count": 9
     },
     {
-      "name": "Travel Services",
-      "score": 77,
-      "label": "普通",
-      "leaders": [
-        "VIK",
-        "MMYT",
-        "TCOM"
-      ],
-      "count": 3
-    },
-    {
-      "name": "Insurance Brokers",
-      "score": 75,
-      "label": "普通",
-      "leaders": [
-        "WTW",
-        "AON",
-        "ARX"
-      ],
-      "count": 3
-    },
-    {
-      "name": "Personal Care",
-      "score": 75,
-      "label": "普通",
-      "leaders": [
-        "SLSN",
-        "COTY",
-        "HLF"
-      ],
-      "count": 8
-    },
-    {
-      "name": "Entertainment",
+      "name": "Building Products & Equipment",
       "score": 74,
       "label": "普通",
       "leaders": [
-        "RBLX",
-        "DIS",
-        "LION"
+        "JLHL",
+        "AEHL"
       ],
-      "count": 15
+      "count": 4
     },
     {
       "name": "IT Services",
-      "score": 74,
+      "score": 73,
       "label": "普通",
       "leaders": [
         "TTEC",
@@ -126,7 +125,7 @@
     },
     {
       "name": "Restaurants",
-      "score": 73,
+      "score": 72,
       "label": "普通",
       "leaders": [
         "CHSN",
@@ -136,19 +135,8 @@
       "count": 4
     },
     {
-      "name": "Grocery & Drug Retail",
-      "score": 71,
-      "label": "普通",
-      "leaders": [
-        "COST",
-        "KR",
-        "UNFI"
-      ],
-      "count": 14
-    },
-    {
       "name": "Drug Manufacturers - General",
-      "score": 71,
+      "score": 72,
       "label": "普通",
       "leaders": [
         "SNY",
@@ -158,24 +146,26 @@
       "count": 6
     },
     {
-      "name": "Shipping",
-      "score": 71,
-      "label": "普通",
-      "leaders": [
-        "PANL",
-        "INSW"
-      ],
-      "count": 3
-    },
-    {
-      "name": "Building Products & Equipment",
+      "name": "Grocery & Drug Retail",
       "score": 70,
       "label": "普通",
       "leaders": [
-        "JLHL",
-        "AEHL"
+        "UNFI",
+        "COST",
+        "CART"
       ],
-      "count": 4
+      "count": 14
+    },
+    {
+      "name": "Entertainment",
+      "score": 70,
+      "label": "普通",
+      "leaders": [
+        "RBLX",
+        "DIS",
+        "LION"
+      ],
+      "count": 16
     },
     {
       "name": "Apparel & Luxury Goods",
@@ -189,85 +179,19 @@
       "count": 18
     },
     {
-      "name": "Specialty Business Services",
-      "score": 70,
-      "label": "普通",
-      "leaders": [
-        "RELX",
-        "CRE",
-        "TRI"
-      ],
-      "count": 6
-    },
-    {
-      "name": "Medical Devices",
-      "score": 69,
-      "label": "普通",
-      "leaders": [
-        "LIVN",
-        "STE",
-        "PHG"
-      ],
-      "count": 7
-    },
-    {
-      "name": "Health Care Technology",
-      "score": 68,
-      "label": "普通",
-      "leaders": [
-        "EMBC",
-        "TDOC",
-        "PRVA"
-      ],
-      "count": 14
-    },
-    {
-      "name": "Drug Manufacturers - Specialty & Generic",
-      "score": 67,
-      "label": "普通",
-      "leaders": [
-        "BHC",
-        "KNSA",
-        "RDY"
-      ],
-      "count": 14
-    },
-    {
-      "name": "Packaging",
-      "score": 67,
-      "label": "普通",
-      "leaders": [
-        "GPK",
-        "ATR",
-        "CCK"
-      ],
-      "count": 10
-    },
-    {
-      "name": "Hospitality & Leisure",
-      "score": 66,
-      "label": "普通",
-      "leaders": [
-        "SG",
-        "LIND",
-        "CBRL"
-      ],
-      "count": 63
-    },
-    {
       "name": "Building Products",
-      "score": 65,
+      "score": 68,
       "label": "普通",
       "leaders": [
         "SWIM",
         "MAS",
-        "FBIN"
+        "TREX"
       ],
       "count": 15
     },
     {
       "name": "Commercial Services",
-      "score": 65,
+      "score": 68,
       "label": "普通",
       "leaders": [
         "ADT",
@@ -277,8 +201,29 @@
       "count": 21
     },
     {
+      "name": "Shipping",
+      "score": 68,
+      "label": "普通",
+      "leaders": [
+        "PANL",
+        "INSW"
+      ],
+      "count": 3
+    },
+    {
+      "name": "Drug Manufacturers - Specialty & Generic",
+      "score": 67,
+      "label": "普通",
+      "leaders": [
+        "ADCT",
+        "BHC",
+        "KNSA"
+      ],
+      "count": 14
+    },
+    {
       "name": "General & Online Retail",
-      "score": 65,
+      "score": 67,
       "label": "普通",
       "leaders": [
         "KSS",
@@ -286,6 +231,83 @@
         "OLLI"
       ],
       "count": 17
+    },
+    {
+      "name": "Health Care Technology",
+      "score": 67,
+      "label": "普通",
+      "leaders": [
+        "EMBC",
+        "PRVA",
+        "TDOC"
+      ],
+      "count": 14
+    },
+    {
+      "name": "Industrial Distribution & Rental",
+      "score": 67,
+      "label": "普通",
+      "leaders": [
+        "SITE",
+        "URI",
+        "HLMN"
+      ],
+      "count": 11
+    },
+    {
+      "name": "Medical Devices",
+      "score": 67,
+      "label": "普通",
+      "leaders": [
+        "LIVN",
+        "STE",
+        "PHG"
+      ],
+      "count": 7
+    },
+    {
+      "name": "Airlines",
+      "score": 66,
+      "label": "普通",
+      "leaders": [
+        "ULCC",
+        "VLRS",
+        "ALGT"
+      ],
+      "count": 11
+    },
+    {
+      "name": "Hospitality & Leisure",
+      "score": 66,
+      "label": "普通",
+      "leaders": [
+        "SG",
+        "LIND",
+        "AMC"
+      ],
+      "count": 63
+    },
+    {
+      "name": "Building Materials",
+      "score": 66,
+      "label": "普通",
+      "leaders": [
+        "TGLS",
+        "VMC",
+        "MLM"
+      ],
+      "count": 7
+    },
+    {
+      "name": "Leisure Products",
+      "score": 66,
+      "label": "普通",
+      "leaders": [
+        "HAS",
+        "SWBI",
+        "FNKO"
+      ],
+      "count": 7
     },
     {
       "name": "Gas Utilities",
@@ -299,8 +321,62 @@
       "count": 7
     },
     {
-      "name": "Oil & Gas Midstream",
+      "name": "Packaging",
       "score": 65,
+      "label": "普通",
+      "leaders": [
+        "GPK",
+        "ATR",
+        "AVY"
+      ],
+      "count": 10
+    },
+    {
+      "name": "Specialty Business Services",
+      "score": 65,
+      "label": "普通",
+      "leaders": [
+        "RELX",
+        "TRI",
+        "TIC"
+      ],
+      "count": 6
+    },
+    {
+      "name": "Diagnostics & Research",
+      "score": 65,
+      "label": "普通",
+      "leaders": [
+        "ICLR",
+        "QGEN"
+      ],
+      "count": 3
+    },
+    {
+      "name": "Pharmaceuticals",
+      "score": 64,
+      "label": "普通",
+      "leaders": [
+        "IRWD",
+        "BIIB",
+        "MEDS"
+      ],
+      "count": 30
+    },
+    {
+      "name": "Medical Devices & Supplies",
+      "score": 63,
+      "label": "普通",
+      "leaders": [
+        "FIGS",
+        "LUNG",
+        "GKOS"
+      ],
+      "count": 53
+    },
+    {
+      "name": "Oil & Gas Midstream",
+      "score": 63,
       "label": "普通",
       "leaders": [
         "DHT",
@@ -310,61 +386,19 @@
       "count": 13
     },
     {
-      "name": "Building Materials",
-      "score": 65,
-      "label": "普通",
-      "leaders": [
-        "TGLS",
-        "VMC",
-        "MLM"
-      ],
-      "count": 6
-    },
-    {
-      "name": "Pharmaceuticals",
-      "score": 64,
-      "label": "普通",
-      "leaders": [
-        "MEDS",
-        "BIIB",
-        "IRWD"
-      ],
-      "count": 30
-    },
-    {
-      "name": "Beverages - Brewers",
-      "score": 64,
-      "label": "普通",
-      "leaders": [
-        "FMX",
-        "BUD"
-      ],
-      "count": 3
-    },
-    {
-      "name": "Insurance - Diversified",
-      "score": 64,
-      "label": "普通",
-      "leaders": [
-        "PLGO",
-        "ACGL"
-      ],
-      "count": 4
-    },
-    {
       "name": "Retail REITs",
-      "score": 64,
+      "score": 62,
       "label": "普通",
       "leaders": [
         "SPG",
         "KIM",
         "BRX"
       ],
-      "count": 16
+      "count": 17
     },
     {
       "name": "Health Care REITs",
-      "score": 64,
+      "score": 62,
       "label": "普通",
       "leaders": [
         "AHR",
@@ -374,41 +408,8 @@
       "count": 10
     },
     {
-      "name": "Leisure Products",
-      "score": 64,
-      "label": "普通",
-      "leaders": [
-        "HAS",
-        "FNKO",
-        "SWBI"
-      ],
-      "count": 7
-    },
-    {
-      "name": "Medical Devices & Supplies",
-      "score": 63,
-      "label": "普通",
-      "leaders": [
-        "LUNG",
-        "FIGS",
-        "SKYA"
-      ],
-      "count": 57
-    },
-    {
-      "name": "Professional Services",
-      "score": 63,
-      "label": "普通",
-      "leaders": [
-        "ZIP",
-        "BAH",
-        "MPU"
-      ],
-      "count": 24
-    },
-    {
       "name": "Freight & Logistics",
-      "score": 63,
+      "score": 62,
       "label": "普通",
       "leaders": [
         "FWRD",
@@ -418,92 +419,57 @@
       "count": 10
     },
     {
-      "name": "Electric Utilities",
-      "score": 62,
-      "label": "普通",
-      "leaders": [
-        "VGAS",
-        "ED",
-        "EIX"
-      ],
-      "count": 32
-    },
-    {
-      "name": "Insurance",
-      "score": 62,
-      "label": "普通",
-      "leaders": [
-        "RYAN",
-        "MRSH",
-        "HGTY"
-      ],
-      "count": 38
-    },
-    {
       "name": "Specialty Retail",
       "score": 61,
       "label": "普通",
       "leaders": [
         "UPBD",
-        "ARHS",
-        "GME"
+        "AEO",
+        "ARHS"
       ],
       "count": 47
     },
     {
-      "name": "Marine Shipping",
+      "name": "Beverages - Brewers",
       "score": 61,
       "label": "普通",
       "leaders": [
-        "ECO",
-        "ZIM",
-        "ASC"
+        "FMX",
+        "BUD"
       ],
-      "count": 9
+      "count": 3
     },
     {
-      "name": "Industrial Distribution & Rental",
+      "name": "Professional Services",
       "score": 61,
       "label": "普通",
       "leaders": [
-        "SITE",
-        "URI",
-        "FAST"
+        "ZIP",
+        "MPU",
+        "BAH"
       ],
-      "count": 11
+      "count": 24
     },
     {
-      "name": "Media",
+      "name": "Electric Utilities",
       "score": 61,
       "label": "普通",
       "leaders": [
-        "GTN",
-        "SSP",
-        "MGNI"
+        "EIX",
+        "VGAS",
+        "WEC"
       ],
-      "count": 20
+      "count": 32
     },
     {
-      "name": "Software",
+      "name": "Insurance - Diversified",
       "score": 60,
       "label": "普通",
       "leaders": [
-        "NTSK",
-        "BMBL",
-        "BRZE"
+        "PLGO",
+        "ACGL"
       ],
-      "count": 163
-    },
-    {
-      "name": "Health Care Providers",
-      "score": 60,
-      "label": "普通",
-      "leaders": [
-        "SGRY",
-        "ARDT",
-        "PGNY"
-      ],
-      "count": 43
+      "count": 4
     },
     {
       "name": "Medical Instruments & Supplies",
@@ -526,57 +492,70 @@
       "count": 4
     },
     {
-      "name": "Packaged Foods",
+      "name": "Conglomerates",
       "score": 60,
       "label": "普通",
       "leaders": [
-        "NOMD",
-        "OTLY",
-        "MICC"
+        "CODI",
+        "MMM",
+        "HON"
       ],
       "count": 5
     },
     {
-      "name": "Airlines",
-      "score": 59,
+      "name": "Household Durables",
+      "score": 60,
       "label": "普通",
       "leaders": [
-        "ULCC",
-        "LUV",
-        "VLRS"
+        "CRCT",
+        "SONO",
+        "SKY"
       ],
-      "count": 10
+      "count": 16
     },
     {
-      "name": "Packaging & Containers",
+      "name": "Software",
       "score": 59,
       "label": "普通",
       "leaders": [
-        "AMCR"
+        "BMBL",
+        "BNAI",
+        "BRZE"
       ],
-      "count": 3
+      "count": 164
     },
     {
-      "name": "Automobiles",
+      "name": "Health Care Providers",
       "score": 59,
       "label": "普通",
       "leaders": [
-        "LVWR",
-        "HOG",
-        "CARS"
+        "SGRY",
+        "ARDT",
+        "PGNY"
       ],
-      "count": 12
+      "count": 43
     },
     {
-      "name": "Rail & Road Transport",
+      "name": "Insurance",
       "score": 59,
       "label": "普通",
       "leaders": [
-        "RXO",
-        "TRN",
-        "XPO"
+        "RYAN",
+        "MRSH",
+        "AJG"
       ],
-      "count": 12
+      "count": 38
+    },
+    {
+      "name": "Specialty REITs",
+      "score": 59,
+      "label": "普通",
+      "leaders": [
+        "SMA",
+        "OUT",
+        "CCI"
+      ],
+      "count": 19
     },
     {
       "name": "Multi-Utilities",
@@ -590,52 +569,72 @@
       "count": 6
     },
     {
-      "name": "Conglomerates",
+      "name": "Rail & Road Transport",
       "score": 58,
       "label": "普通",
       "leaders": [
-        "CODI",
-        "MMM",
-        "HON"
+        "RXO",
+        "XPO",
+        "TRN"
+      ],
+      "count": 12
+    },
+    {
+      "name": "Media",
+      "score": 58,
+      "label": "普通",
+      "leaders": [
+        "GTN",
+        "MGNI",
+        "SSP"
+      ],
+      "count": 20
+    },
+    {
+      "name": "Marine Shipping",
+      "score": 57,
+      "label": "普通",
+      "leaders": [
+        "ECO",
+        "ZIM",
+        "ASC"
+      ],
+      "count": 9
+    },
+    {
+      "name": "Packaged Foods",
+      "score": 57,
+      "label": "普通",
+      "leaders": [
+        "NOMD",
+        "OTLY",
+        "MICC"
       ],
       "count": 5
     },
     {
-      "name": "Specialty REITs",
-      "score": 57,
-      "label": "普通",
-      "leaders": [
-        "SMA",
-        "EXR",
-        "OUT"
-      ],
-      "count": 19
-    },
-    {
-      "name": "Tobacco",
-      "score": 57,
-      "label": "普通",
-      "leaders": [
-        "MO",
-        "BTI",
-        "PM"
-      ],
-      "count": 5
-    },
-    {
-      "name": "Household Durables",
+      "name": "Packaging & Containers",
       "score": 56,
       "label": "普通",
       "leaders": [
-        "CRCT",
-        "SONO",
-        "MHK"
+        "AMCR"
       ],
-      "count": 16
+      "count": 3
+    },
+    {
+      "name": "Automobiles",
+      "score": 56,
+      "label": "普通",
+      "leaders": [
+        "HOG",
+        "LVWR",
+        "CARS"
+      ],
+      "count": 12
     },
     {
       "name": "Utilities - Regulated Electric",
-      "score": 55,
+      "score": 56,
       "label": "普通",
       "leaders": [
         "FTS",
@@ -644,8 +643,29 @@
       "count": 5
     },
     {
-      "name": "Payments & Specialty Finance",
+      "name": "Machinery",
       "score": 54,
+      "label": "弱い",
+      "leaders": [
+        "ENOV",
+        "PSN",
+        "GPGI"
+      ],
+      "count": 45
+    },
+    {
+      "name": "Tobacco",
+      "score": 54,
+      "label": "弱い",
+      "leaders": [
+        "MO",
+        "BTI"
+      ],
+      "count": 5
+    },
+    {
+      "name": "Payments & Specialty Finance",
+      "score": 53,
       "label": "弱い",
       "leaders": [
         "MA",
@@ -655,59 +675,15 @@
       "count": 15
     },
     {
-      "name": "Telecom Services",
+      "name": "Diversified REITs",
       "score": 53,
       "label": "弱い",
       "leaders": [
-        "LBTYK",
-        "TU",
-        "LBTYA"
+        "ESRT",
+        "CUBE",
+        "COLD"
       ],
-      "count": 12
-    },
-    {
-      "name": "Industrial REITs",
-      "score": 53,
-      "label": "弱い",
-      "leaders": [
-        "STAG",
-        "REXR",
-        "TRNO"
-      ],
-      "count": 6
-    },
-    {
-      "name": "Information Technology Services",
-      "score": 52,
-      "label": "弱い",
-      "leaders": [
-        "JZ",
-        "ACN",
-        "WIT"
-      ],
-      "count": 15
-    },
-    {
-      "name": "Food Products",
-      "score": 52,
-      "label": "弱い",
-      "leaders": [
-        "BRBR",
-        "TSN",
-        "SMPL"
-      ],
-      "count": 31
-    },
-    {
-      "name": "Machinery",
-      "score": 52,
-      "label": "弱い",
-      "leaders": [
-        "ENOV",
-        "PSN",
-        "ATMU"
-      ],
-      "count": 45
+      "count": 20
     },
     {
       "name": "Steel",
@@ -719,19 +695,39 @@
       "count": 4
     },
     {
-      "name": "Diversified REITs",
+      "name": "Telecom Services",
       "score": 52,
       "label": "弱い",
       "leaders": [
-        "ESRT",
-        "COLD",
-        "CUBE"
+        "TU",
+        "LBTYA",
+        "LBTYK"
       ],
-      "count": 20
+      "count": 12
+    },
+    {
+      "name": "Apparel Manufacturing",
+      "score": 52,
+      "label": "弱い",
+      "leaders": [
+        "ZGN"
+      ],
+      "count": 3
+    },
+    {
+      "name": "Food Products",
+      "score": 51,
+      "label": "弱い",
+      "leaders": [
+        "BRBR",
+        "SMPL",
+        "BGS"
+      ],
+      "count": 31
     },
     {
       "name": "Consumer Services",
-      "score": 52,
+      "score": 51,
       "label": "弱い",
       "leaders": [
         "FTDR",
@@ -741,23 +737,24 @@
       "count": 12
     },
     {
-      "name": "Apparel Manufacturing",
+      "name": "Industrial REITs",
       "score": 51,
       "label": "弱い",
       "leaders": [
-        "ZGN"
+        "STAG"
       ],
-      "count": 3
+      "count": 6
     },
     {
-      "name": "Real Estate Services",
+      "name": "Information Technology Services",
       "score": 50,
       "label": "弱い",
       "leaders": [
-        "BEKE",
-        "IHS"
+        "JZ",
+        "ACN",
+        "WIT"
       ],
-      "count": 3
+      "count": 15
     },
     {
       "name": "Residential REITs",
@@ -765,21 +762,10 @@
       "label": "弱い",
       "leaders": [
         "AMH",
-        "UDR",
-        "ELS"
+        "SUI",
+        "UDR"
       ],
-      "count": 12
-    },
-    {
-      "name": "Internet Media & Services",
-      "score": 49,
-      "label": "弱い",
-      "leaders": [
-        "EVER",
-        "MAX",
-        "PPLI"
-      ],
-      "count": 24
+      "count": 13
     },
     {
       "name": "Office REITs",
@@ -787,20 +773,19 @@
       "label": "弱い",
       "leaders": [
         "CUZ",
-        "PDM"
+        "PDM",
+        "BXP"
       ],
       "count": 7
     },
     {
-      "name": "Internet Retail",
+      "name": "Mortgage Finance",
       "score": 49,
       "label": "弱い",
       "leaders": [
-        "CPNG",
-        "PDD",
-        "GLBE"
+        "RKT"
       ],
-      "count": 10
+      "count": 4
     },
     {
       "name": "Software - Application",
@@ -811,25 +796,35 @@
         "SHOP",
         "YMM"
       ],
-      "count": 21
+      "count": 20
     },
     {
-      "name": "Oil & Gas Equipment & Services",
+      "name": "Internet Retail",
       "score": 48,
       "label": "弱い",
       "leaders": [
-        "STAK",
-        "TS"
+        "CPNG",
+        "PDD",
+        "GLBE"
       ],
-      "count": 7
+      "count": 10
     },
     {
-      "name": "Mortgage Finance",
-      "score": 48,
+      "name": "Power Producers & Renewables",
+      "score": 47,
       "label": "弱い",
       "leaders": [
-        "RKT"
+        "TLN",
+        "BEPC",
+        "CWEN"
       ],
+      "count": 8
+    },
+    {
+      "name": "Oil & Gas Drilling",
+      "score": 47,
+      "label": "弱い",
+      "leaders": [],
       "count": 4
     },
     {
@@ -841,104 +836,75 @@
         "EXTR",
         "MSI"
       ],
-      "count": 23
-    },
-    {
-      "name": "Oil & Gas Drilling",
-      "score": 46,
-      "label": "弱い",
-      "leaders": [
-        "BORR"
-      ],
-      "count": 4
-    },
-    {
-      "name": "Chemicals",
-      "score": 45,
-      "label": "弱い",
-      "leaders": [
-        "DD",
-        "PPG",
-        "ECL"
-      ],
-      "count": 37
-    },
-    {
-      "name": "Power Producers & Renewables",
-      "score": 45,
-      "label": "弱い",
-      "leaders": [
-        "TLN",
-        "BEPC",
-        "CWEN"
-      ],
-      "count": 8
-    },
-    {
-      "name": "Capital Markets",
-      "score": 44,
-      "label": "弱い",
-      "leaders": [
-        "NDAQ",
-        "TW",
-        "MSCI"
-      ],
-      "count": 142
-    },
-    {
-      "name": "Biotechnology",
-      "score": 43,
-      "label": "弱い",
-      "leaders": [
-        "KOD",
-        "XERS",
-        "CDNA"
-      ],
-      "count": 278
+      "count": 22
     },
     {
       "name": "Construction & Engineering",
-      "score": 43,
+      "score": 46,
       "label": "弱い",
       "leaders": [
         "ACM",
         "APG",
-        "TPC"
+        "MWH"
       ],
       "count": 19
     },
     {
-      "name": "Banks",
-      "score": 43,
+      "name": "Chemicals",
+      "score": 46,
       "label": "弱い",
       "leaders": [
-        "CBC"
+        "DD",
+        "PPG",
+        "AXTA"
       ],
-      "count": 64
+      "count": 37
     },
     {
-      "name": "Oil & Gas Integrated",
-      "score": 43,
+      "name": "Internet Media & Services",
+      "score": 46,
       "label": "弱い",
       "leaders": [
-        "SHEL",
-        "SU",
-        "BP"
+        "MAX",
+        "EVER",
+        "PPLI"
       ],
-      "count": 9
+      "count": 24
     },
     {
-      "name": "Household & Personal Products",
-      "score": 43,
+      "name": "Oil & Gas Equipment & Services",
+      "score": 45,
       "label": "弱い",
       "leaders": [
-        "UL"
+        "TS"
       ],
-      "count": 3
+      "count": 7
+    },
+    {
+      "name": "Biotechnology",
+      "score": 44,
+      "label": "弱い",
+      "leaders": [
+        "KOD",
+        "XERS",
+        "GMAB"
+      ],
+      "count": 279
+    },
+    {
+      "name": "Aerospace & Defense",
+      "score": 44,
+      "label": "弱い",
+      "leaders": [
+        "VTSI",
+        "POWW",
+        "CAE"
+      ],
+      "count": 47
     },
     {
       "name": "Real Estate Development & Services",
-      "score": 42,
+      "score": 44,
       "label": "弱い",
       "leaders": [
         "CSGP",
@@ -948,19 +914,39 @@
       "count": 10
     },
     {
-      "name": "Fixed & Integrated Telecom",
+      "name": "Capital Markets",
+      "score": 43,
+      "label": "弱い",
+      "leaders": [
+        "NDAQ",
+        "TW",
+        "MSCI"
+      ],
+      "count": 142
+    },
+    {
+      "name": "Oil & Gas Integrated",
       "score": 42,
       "label": "弱い",
       "leaders": [
-        "CHTR",
-        "LILAK",
-        "GSAT"
+        "SHEL",
+        "SU"
       ],
-      "count": 14
+      "count": 9
+    },
+    {
+      "name": "Electronic Components",
+      "score": 42,
+      "label": "弱い",
+      "leaders": [
+        "RAL",
+        "TEL"
+      ],
+      "count": 5
     },
     {
       "name": "Internet Content & Information",
-      "score": 42,
+      "score": 41,
       "label": "弱い",
       "leaders": [
         "TME",
@@ -969,8 +955,26 @@
       "count": 10
     },
     {
+      "name": "Consumer Defensive",
+      "score": 41,
+      "label": "弱い",
+      "leaders": [
+        "FAMI"
+      ],
+      "count": 3
+    },
+    {
+      "name": "Engineering & Construction",
+      "score": 41,
+      "label": "弱い",
+      "leaders": [
+        "FER"
+      ],
+      "count": 3
+    },
+    {
       "name": "Credit Services",
-      "score": 42,
+      "score": 41,
       "label": "弱い",
       "leaders": [
         "KLAR"
@@ -978,19 +982,28 @@
       "count": 3
     },
     {
-      "name": "Aerospace & Defense",
-      "score": 41,
+      "name": "Banks",
+      "score": 40,
       "label": "弱い",
       "leaders": [
-        "VTSI",
-        "AMTM",
-        "POWW"
+        "CBC"
       ],
-      "count": 46
+      "count": 66
+    },
+    {
+      "name": "Fixed & Integrated Telecom",
+      "score": 40,
+      "label": "弱い",
+      "leaders": [
+        "CHTR",
+        "LILAK",
+        "GOGO"
+      ],
+      "count": 14
     },
     {
       "name": "Oil, Gas & Fuels",
-      "score": 41,
+      "score": 39,
       "label": "弱い",
       "leaders": [
         "RRC",
@@ -1000,15 +1013,8 @@
       "count": 79
     },
     {
-      "name": "Banks - Diversified",
-      "score": 41,
-      "label": "弱い",
-      "leaders": [],
-      "count": 13
-    },
-    {
       "name": "Technology",
-      "score": 40,
+      "score": 39,
       "label": "弱い",
       "leaders": [
         "CAN",
@@ -1018,28 +1024,12 @@
       "count": 9
     },
     {
-      "name": "Oil & Gas E&P",
-      "score": 40,
-      "label": "弱い",
-      "leaders": [
-        "GFR"
-      ],
-      "count": 8
-    },
-    {
-      "name": "Healthcare",
+      "name": "Household & Personal Products",
       "score": 39,
       "label": "弱い",
       "leaders": [
-        "COSM"
+        "UL"
       ],
-      "count": 5
-    },
-    {
-      "name": "Education & Training Services",
-      "score": 39,
-      "label": "弱い",
-      "leaders": [],
       "count": 3
     },
     {
@@ -1052,24 +1042,20 @@
       "count": 6
     },
     {
-      "name": "Banks - Regional",
+      "name": "Banks - Diversified",
       "score": 38,
       "label": "弱い",
-      "leaders": [
-        "HDB",
-        "IBN"
-      ],
-      "count": 12
+      "leaders": [],
+      "count": 13
     },
     {
-      "name": "Specialty Chemicals",
+      "name": "Oil & Gas E&P",
       "score": 38,
       "label": "弱い",
       "leaders": [
-        "SOLS",
-        "LIN"
+        "GFR"
       ],
-      "count": 6
+      "count": 8
     },
     {
       "name": "Consumer Lending",
@@ -1089,13 +1075,23 @@
       "leaders": [
         "VNT",
         "XMTR",
-        "FTV"
+        "MIR"
       ],
       "count": 30
     },
     {
+      "name": "Banks - Regional",
+      "score": 36,
+      "label": "弱い",
+      "leaders": [
+        "HDB",
+        "IBN"
+      ],
+      "count": 12
+    },
+    {
       "name": "Consumer Electronics",
-      "score": 37,
+      "score": 36,
       "label": "弱い",
       "leaders": [
         "SONY"
@@ -1103,132 +1099,148 @@
       "count": 3
     },
     {
-      "name": "Computers & Hardware",
-      "score": 36,
-      "label": "弱い",
-      "leaders": [
-        "SPWR",
-        "P",
-        "AAPL"
-      ],
-      "count": 20
-    },
-    {
-      "name": "Farm Products",
-      "score": 35,
-      "label": "弱い",
-      "leaders": [],
-      "count": 3
-    },
-    {
-      "name": "Electronic Components",
-      "score": 35,
-      "label": "弱い",
-      "leaders": [
-        "RAL",
-        "TEL"
-      ],
-      "count": 6
-    },
-    {
-      "name": "Electronic Gaming & Multimedia",
-      "score": 34,
-      "label": "弱い",
-      "leaders": [],
-      "count": 3
-    },
-    {
       "name": "Electrical Equipment",
-      "score": 33,
+      "score": 35,
       "label": "弱い",
       "leaders": [
         "HAYW",
         "GNRC",
         "RRX"
       ],
-      "count": 27
-    },
-    {
-      "name": "Software - Infrastructure",
-      "score": 33,
-      "label": "弱い",
-      "leaders": [
-        "BB",
-        "CHKP",
-        "CLBT"
-      ],
-      "count": 16
+      "count": 29
     },
     {
       "name": "Gold",
-      "score": 31,
+      "score": 35,
       "label": "弱い",
       "leaders": [
-        "FNV",
-        "OR"
+        "GAU",
+        "OR",
+        "FNV"
       ],
       "count": 29
     },
     {
-      "name": "Engineering & Construction",
-      "score": 31,
+      "name": "Farm Products",
+      "score": 35,
       "label": "弱い",
       "leaders": [
-        "FER"
+        "DOLE"
       ],
       "count": 3
     },
     {
-      "name": "Oilfield Services & Equipment",
-      "score": 30,
+      "name": "Computers & Hardware",
+      "score": 34,
       "label": "弱い",
       "leaders": [
-        "FLOC"
+        "SPWR",
+        "P",
+        "AAPL"
       ],
-      "count": 26
+      "count": 21
     },
     {
-      "name": "Auto Parts",
-      "score": 30,
+      "name": "Healthcare",
+      "score": 34,
       "label": "弱い",
       "leaders": [
-        "MOD",
-        "ALV"
+        "COSM"
       ],
-      "count": 25
+      "count": 5
+    },
+    {
+      "name": "Software - Infrastructure",
+      "score": 34,
+      "label": "弱い",
+      "leaders": [
+        "DTSS",
+        "BB",
+        "CHKP"
+      ],
+      "count": 18
+    },
+    {
+      "name": "Consumer Cyclical",
+      "score": 33,
+      "label": "弱い",
+      "leaders": [
+        "EZGO"
+      ],
+      "count": 3
+    },
+    {
+      "name": "Specialty Chemicals",
+      "score": 33,
+      "label": "弱い",
+      "leaders": [
+        "SOLS",
+        "LIN"
+      ],
+      "count": 7
+    },
+    {
+      "name": "Mining & Metals",
+      "score": 32,
+      "label": "弱い",
+      "leaders": [
+        "GRML",
+        "VGZ",
+        "RGLD"
+      ],
+      "count": 33
+    },
+    {
+      "name": "Electronic Gaming & Multimedia",
+      "score": 32,
+      "label": "弱い",
+      "leaders": [],
+      "count": 3
     },
     {
       "name": "Computer Hardware",
-      "score": 30,
+      "score": 32,
       "label": "弱い",
       "leaders": [
+        "QTEX",
         "LOGI"
       ],
       "count": 6
     },
     {
-      "name": "Auto Manufacturers",
-      "score": 30,
+      "name": "Oilfield Services & Equipment",
+      "score": 31,
       "label": "弱い",
       "leaders": [
-        "HMC"
+        "FLOC",
+        "SEI"
       ],
-      "count": 6
+      "count": 26
     },
     {
-      "name": "Mining & Metals",
-      "score": 29,
+      "name": "Auto Parts",
+      "score": 31,
       "label": "弱い",
       "leaders": [
-        "VGZ",
-        "SXC",
-        "NUE"
+        "MOD",
+        "ALSN",
+        "ALV"
       ],
-      "count": 34
+      "count": 25
+    },
+    {
+      "name": "Semiconductors",
+      "score": 31,
+      "label": "弱い",
+      "leaders": [
+        "LAES",
+        "NXPI"
+      ],
+      "count": 13
     },
     {
       "name": "Semiconductors & Chip Equipment",
-      "score": 29,
+      "score": 30,
       "label": "弱い",
       "leaders": [
         "SYNA",
@@ -1238,74 +1250,83 @@
       "count": 60
     },
     {
-      "name": "Semiconductors",
+      "name": "Auto Manufacturers",
       "score": 29,
       "label": "弱い",
       "leaders": [
-        "LAES",
-        "NXPI"
-      ],
-      "count": 13
-    },
-    {
-      "name": "Specialty Industrial Machinery",
-      "score": 29,
-      "label": "弱い",
-      "leaders": [
-        "PNR"
+        "HMC"
       ],
       "count": 6
     },
     {
+      "name": "Specialty Industrial Machinery",
+      "score": 28,
+      "label": "弱い",
+      "leaders": [
+        "PNR"
+      ],
+      "count": 5
+    },
+    {
       "name": "Mortgage REITs",
-      "score": 25,
+      "score": 27,
       "label": "弱い",
       "leaders": [],
       "count": 21
     },
     {
-      "name": "Industrials",
-      "score": 22,
-      "label": "弱い",
-      "leaders": [
-        "GLXG"
-      ],
-      "count": 8
-    },
-    {
       "name": "Silver",
-      "score": 21,
+      "score": 24,
       "label": "弱い",
       "leaders": [],
       "count": 5
     },
     {
       "name": "Other Precious Metals & Mining",
-      "score": 21,
+      "score": 23,
       "label": "弱い",
       "leaders": [],
-      "count": 8
+      "count": 9
     },
     {
       "name": "Copper",
-      "score": 18,
+      "score": 22,
       "label": "弱い",
       "leaders": [],
       "count": 5
     },
     {
-      "name": "Semiconductor Equipment & Materials",
-      "score": 17,
+      "name": "Industrials",
+      "score": 20,
+      "label": "弱い",
+      "leaders": [
+        "GLXG",
+        "CCTG"
+      ],
+      "count": 9
+    },
+    {
+      "name": "Financial",
+      "score": 19,
       "label": "弱い",
       "leaders": [],
       "count": 3
     },
     {
       "name": "Other Industrial Metals & Mining",
+      "score": 18,
+      "label": "弱い",
+      "leaders": [
+        "SKE"
+      ],
+      "count": 18
+    },
+    {
+      "name": "Semiconductor Equipment & Materials",
       "score": 16,
       "label": "弱い",
       "leaders": [],
-      "count": 18
+      "count": 3
     },
     {
       "name": "Uranium",
@@ -1315,25 +1336,18 @@
       "count": 4
     },
     {
+      "name": "Farm & Heavy Construction Machinery",
+      "score": 15,
+      "label": "弱い",
+      "leaders": [],
+      "count": 3
+    },
+    {
       "name": "Solar",
       "score": 14,
       "label": "弱い",
       "leaders": [],
       "count": 5
-    },
-    {
-      "name": "Farm & Heavy Construction Machinery",
-      "score": 13,
-      "label": "弱い",
-      "leaders": [],
-      "count": 3
-    },
-    {
-      "name": "Financial",
-      "score": 11,
-      "label": "弱い",
-      "leaders": [],
-      "count": 3
     },
     {
       "name": "Electrical Equipment & Parts",
@@ -1345,1250 +1359,872 @@
   ],
   "stocks": [
     {
-      "ticker": "ELOG",
-      "name": "ELOG",
+      "ticker": "CHSN",
+      "name": "Chanson International Holding",
       "rs": 100,
-      "industry": "Integrated Freight & Logistics",
-      "sector": "Industrials",
-      "price": 2.5399999618530273,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 102.42,
-      "pct_from_30w": 165.9,
-      "status": "Entry",
-      "industry_score": null
-    },
-    {
-      "ticker": "EZGO",
-      "name": "EZGO Technologies Ltd",
-      "rs": 100,
-      "industry": "Consumer Cyclical",
+      "industry": "Restaurants",
       "sector": "Consumer Cyclical",
-      "price": 6.380000114440918,
+      "price": 4.179999828338623,
       "stage2_entry": true,
       "stage2_active": true,
-      "breakout_pct": 113.32,
-      "pct_from_30w": 95.47,
+      "breakout_pct": 105.82,
+      "pct_from_30w": 257.71,
       "status": "Entry",
-      "industry_score": null
+      "industry_score": 72
     },
     {
-      "ticker": "NTSK",
-      "name": "Netskope Inc.",
+      "ticker": "FAMI",
+      "name": "Farmmi Inc",
       "rs": 100,
-      "industry": "Software",
-      "sector": "Information Technology",
-      "price": 37.209999084472656,
+      "industry": "Consumer Defensive",
+      "sector": "Consumer Defensive",
+      "price": 2.25,
       "stage2_entry": true,
       "stage2_active": true,
-      "breakout_pct": 100.81,
-      "pct_from_30w": 124.42,
-      "status": "Entry",
-      "industry_score": 60
-    },
-    {
-      "ticker": "SPWR",
-      "name": "SunPower Corporation",
-      "rs": 100,
-      "industry": "Computers & Hardware",
-      "sector": "Information Technology",
-      "price": 5.28000020980835,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 146.67,
-      "pct_from_30w": 646.22,
-      "status": "Entry",
-      "industry_score": 36
-    },
-    {
-      "ticker": "BMBL",
-      "name": "Bumble Inc.",
-      "rs": 99,
-      "industry": "Software",
-      "sector": "Information Technology",
-      "price": 6.010000228881836,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.17,
-      "pct_from_30w": 62.18,
-      "status": "Entry",
-      "industry_score": 60
-    },
-    {
-      "ticker": "FOSL",
-      "name": "Fossil Group, Inc.",
-      "rs": 99,
-      "industry": "Apparel & Luxury Goods",
-      "sector": "Consumer Discretionary",
-      "price": 9.420000076293945,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 101.07,
-      "pct_from_30w": 66.19,
-      "status": "Entry",
-      "industry_score": 70
-    },
-    {
-      "ticker": "LUNG",
-      "name": "Pulmonx Corp.",
-      "rs": 99,
-      "industry": "Medical Devices & Supplies",
-      "sector": "Health Care",
-      "price": 3.4200000762939453,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 113.81,
-      "pct_from_30w": 77.77,
-      "status": "Entry",
-      "industry_score": 63
-    },
-    {
-      "ticker": "RPD",
-      "name": "Rapid7, Inc.",
-      "rs": 99,
-      "industry": "Software",
-      "sector": "Information Technology",
-      "price": 19.350000381469727,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 103.98,
-      "pct_from_30w": 67.47,
-      "status": "Entry",
-      "industry_score": 60
-    },
-    {
-      "ticker": "RSKD",
-      "name": "Riskified Ltd",
-      "rs": 99,
-      "industry": "Software - Application",
-      "sector": "Technology",
-      "price": 10.960000038146973,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 104.58,
-      "pct_from_30w": 63.79,
-      "status": "Entry",
-      "industry_score": 48
-    },
-    {
-      "ticker": "TENB",
-      "name": "Tenable Holdings, Inc.",
-      "rs": 99,
-      "industry": "Software",
-      "sector": "Information Technology",
-      "price": 57.540000915527344,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 102.55,
-      "pct_from_30w": 58.47,
-      "status": "Entry",
-      "industry_score": 60
-    },
-    {
-      "ticker": "AMPL",
-      "name": "Amplitude Inc.",
-      "rs": 98,
-      "industry": "Software",
-      "sector": "Information Technology",
-      "price": 20.31999969482422,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 104.05,
-      "pct_from_30w": 67.24,
-      "status": "Entry",
-      "industry_score": 60
-    },
-    {
-      "ticker": "APPN",
-      "name": "Appian Corporation Class A",
-      "rs": 98,
-      "industry": "Software",
-      "sector": "Information Technology",
-      "price": 56.95000076293945,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 101.46,
-      "pct_from_30w": 59.74,
-      "status": "Entry",
-      "industry_score": 60
-    },
-    {
-      "ticker": "AZTA",
-      "name": "Azenta Inc.",
-      "rs": 98,
-      "industry": "Life Science Tools",
-      "sector": "Health Care",
-      "price": 50.040000915527344,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 101.13,
-      "pct_from_30w": 55.52,
-      "status": "Entry",
-      "industry_score": 78
-    },
-    {
-      "ticker": "NABL",
-      "name": "N-able Inc.",
-      "rs": 98,
-      "industry": "Software",
-      "sector": "Information Technology",
-      "price": 5.739999771118164,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 101.06,
-      "pct_from_30w": 35.27,
-      "status": "Entry",
-      "industry_score": 60
-    },
-    {
-      "ticker": "OSPN",
-      "name": "OneSpan Inc.",
-      "rs": 98,
-      "industry": "Software",
-      "sector": "Information Technology",
-      "price": 26.149999618530273,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 102.23,
-      "pct_from_30w": 51.66,
-      "status": "Entry",
-      "industry_score": 60
-    },
-    {
-      "ticker": "PTC",
-      "name": "PTC Inc.",
-      "rs": 98,
-      "industry": "Software",
-      "sector": "Information Technology",
-      "price": 196.89999389648438,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.03,
-      "pct_from_30w": 28.56,
-      "status": "Entry",
-      "industry_score": 60
-    },
-    {
-      "ticker": "AVPT",
-      "name": "AvePoint Inc.",
-      "rs": 97,
-      "industry": "Software",
-      "sector": "Information Technology",
-      "price": 18.90999984741211,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.96,
-      "pct_from_30w": 40.06,
-      "status": "Entry",
-      "industry_score": 60
-    },
-    {
-      "ticker": "BB",
-      "name": "BlackBerry Ltd",
-      "rs": 97,
-      "industry": "Software - Infrastructure",
-      "sector": "Technology",
-      "price": 11.119999885559082,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 103.73,
-      "pct_from_30w": 26.16,
-      "status": "Entry",
-      "industry_score": 33
-    },
-    {
-      "ticker": "KVYO",
-      "name": "Klaviyo Inc.",
-      "rs": 97,
-      "industry": "Software",
-      "sector": "Information Technology",
-      "price": 23.799999237060547,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.34,
-      "pct_from_30w": 34.11,
-      "status": "Entry",
-      "industry_score": 60
-    },
-    {
-      "ticker": "QLYS",
-      "name": "Qualys, Inc.",
-      "rs": 97,
-      "industry": "Software",
-      "sector": "Information Technology",
-      "price": 251.35000610351562,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 103.09,
-      "pct_from_30w": 53.12,
-      "status": "Entry",
-      "industry_score": 60
-    },
-    {
-      "ticker": "APP",
-      "name": "AppLovin Corp. Class A",
-      "rs": 96,
-      "industry": "Software",
-      "sector": "Information Technology",
-      "price": 433.3800048828125,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 105.93,
-      "pct_from_30w": 11.82,
-      "status": "Entry",
-      "industry_score": 60
-    },
-    {
-      "ticker": "DOCU",
-      "name": "DocuSign, Inc.",
-      "rs": 96,
-      "industry": "Software",
-      "sector": "Information Technology",
-      "price": 88.76000213623047,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.54,
-      "pct_from_30w": 41.13,
-      "status": "Entry",
-      "industry_score": 60
-    },
-    {
-      "ticker": "EXTR",
-      "name": "Extreme Networks, Inc.",
-      "rs": 96,
-      "industry": "Networking & Communications Equipment",
-      "sector": "Information Technology",
-      "price": 30.59000015258789,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 106.59,
-      "pct_from_30w": 18.07,
-      "status": "Entry",
-      "industry_score": 46
-    },
-    {
-      "ticker": "IDXX",
-      "name": "IDEXX Laboratories, Inc.",
-      "rs": 96,
-      "industry": "Medical Devices & Supplies",
-      "sector": "Health Care",
-      "price": 722.3200073242188,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.18,
-      "pct_from_30w": 25.94,
-      "status": "Entry",
-      "industry_score": 63
-    },
-    {
-      "ticker": "PANW",
-      "name": "Palo Alto Networks, Inc.",
-      "rs": 96,
-      "industry": "Software",
-      "sector": "Information Technology",
-      "price": 471.1099853515625,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.96,
-      "pct_from_30w": 38.29,
-      "status": "Entry",
-      "industry_score": 60
-    },
-    {
-      "ticker": "PRCH",
-      "name": "Porch Group Inc.",
-      "rs": 96,
-      "industry": "Software",
-      "sector": "Information Technology",
-      "price": 22.809999465942383,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 102.66,
-      "pct_from_30w": 43.94,
-      "status": "Entry",
-      "industry_score": 60
-    },
-    {
-      "ticker": "SENS",
-      "name": "Senseonics Holdings, Inc.",
-      "rs": 96,
-      "industry": "Medical Devices & Supplies",
-      "sector": "Health Care",
-      "price": 12.079999923706055,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 114.18,
-      "pct_from_30w": 56.61,
-      "status": "Entry",
-      "industry_score": 63
-    },
-    {
-      "ticker": "AXGN",
-      "name": "AxoGen, Inc.",
-      "rs": 95,
-      "industry": "Medical Devices & Supplies",
-      "sector": "Health Care",
-      "price": 64.25,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 101.55,
-      "pct_from_30w": 41.6,
-      "status": "Entry",
-      "industry_score": 63
-    },
-    {
-      "ticker": "UIS",
-      "name": "Unisys Corporation",
-      "rs": 95,
-      "industry": "IT Services",
-      "sector": "Information Technology",
-      "price": 3.2799999713897705,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 105.47,
-      "pct_from_30w": 9.53,
-      "status": "Entry",
-      "industry_score": 74
-    },
-    {
-      "ticker": "G",
-      "name": "Genpact Ltd",
-      "rs": 94,
-      "industry": "Information Technology Services",
-      "sector": "Technology",
-      "price": 46.290000915527344,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 101.27,
-      "pct_from_30w": 31.75,
-      "status": "Entry",
-      "industry_score": 52
-    },
-    {
-      "ticker": "IBN",
-      "name": "ICICI Bank Ltd ADR",
-      "rs": 93,
-      "industry": "Banks - Regional",
-      "sector": "Financial",
-      "price": 37.88999938964844,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 101.26,
-      "pct_from_30w": 27.47,
-      "status": "Entry",
-      "industry_score": 38
-    },
-    {
-      "ticker": "INN",
-      "name": "Summit Hotel Properties, Inc.",
-      "rs": 93,
-      "industry": "Hotel REITs",
-      "sector": "Real Estate",
-      "price": 7.25,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.14,
-      "pct_from_30w": 15.23,
-      "status": "Entry",
-      "industry_score": 87
-    },
-    {
-      "ticker": "EVER",
-      "name": "EverQuote, Inc.",
-      "rs": 92,
-      "industry": "Internet Media & Services",
-      "sector": "Communication Services",
-      "price": 29.799999237060547,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 102.76,
-      "pct_from_30w": 26.62,
-      "status": "Entry",
-      "industry_score": 49
-    },
-    {
-      "ticker": "MANH",
-      "name": "Manhattan Associates, Inc.",
-      "rs": 92,
-      "industry": "Software",
-      "sector": "Information Technology",
-      "price": 262.80999755859375,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 102.2,
-      "pct_from_30w": 35.06,
-      "status": "Entry",
-      "industry_score": 60
-    },
-    {
-      "ticker": "MAX",
-      "name": "MediaAlpha, Inc.",
-      "rs": 92,
-      "industry": "Internet Media & Services",
-      "sector": "Communication Services",
-      "price": 14.899999618530273,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 101.02,
-      "pct_from_30w": 25.66,
-      "status": "Entry",
-      "industry_score": 49
-    },
-    {
-      "ticker": "PSN",
-      "name": "Parsons Corporation",
-      "rs": 92,
-      "industry": "Machinery",
-      "sector": "Industrials",
-      "price": 58.959999084472656,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.63,
-      "pct_from_30w": 16.5,
-      "status": "Entry",
-      "industry_score": 52
-    },
-    {
-      "ticker": "RCL",
-      "name": "Royal Caribbean Group",
-      "rs": 92,
-      "industry": "Hospitality & Leisure",
-      "sector": "Consumer Discretionary",
-      "price": 329.8800048828125,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.08,
-      "pct_from_30w": 14.08,
-      "status": "Entry",
-      "industry_score": 66
-    },
-    {
-      "ticker": "DRH",
-      "name": "DiamondRock Hospitality Company",
-      "rs": 91,
-      "industry": "Hotel REITs",
-      "sector": "Real Estate",
-      "price": 15.149999618530273,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.73,
-      "pct_from_30w": 20.12,
-      "status": "Entry",
-      "industry_score": 87
-    },
-    {
-      "ticker": "INTA",
-      "name": "Intapp Inc.",
-      "rs": 91,
-      "industry": "Software",
-      "sector": "Information Technology",
-      "price": 48.4900016784668,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 101.04,
-      "pct_from_30w": 37.82,
-      "status": "Entry",
-      "industry_score": 60
-    },
-    {
-      "ticker": "PEB",
-      "name": "Pebblebrook Hotel Trust",
-      "rs": 91,
-      "industry": "Hotel REITs",
-      "sector": "Real Estate",
-      "price": 22.399999618530273,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 101.36,
-      "pct_from_30w": 19.19,
-      "status": "Entry",
-      "industry_score": 87
-    },
-    {
-      "ticker": "GTLB",
-      "name": "GitLab Inc.",
-      "rs": 90,
-      "industry": "Software",
-      "sector": "Information Technology",
-      "price": 57.63999938964844,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 102.42,
-      "pct_from_30w": 41.03,
-      "status": "Entry",
-      "industry_score": 60
-    },
-    {
-      "ticker": "H",
-      "name": "Hyatt Hotels Corporation",
-      "rs": 90,
-      "industry": "Hospitality & Leisure",
-      "sector": "Consumer Discretionary",
-      "price": 195.5,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 101.89,
-      "pct_from_30w": 9.12,
-      "status": "Entry",
-      "industry_score": 66
-    },
-    {
-      "ticker": "QNST",
-      "name": "QuinStreet, Inc.",
-      "rs": 90,
-      "industry": "Media",
-      "sector": "Communication Services",
-      "price": 22.100000381469727,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 106.97,
-      "pct_from_30w": 33.73,
-      "status": "Entry",
-      "industry_score": 61
-    },
-    {
-      "ticker": "UNFI",
-      "name": "United Natural Foods, Inc.",
-      "rs": 90,
-      "industry": "Grocery & Drug Retail",
-      "sector": "Consumer Staples",
-      "price": 55.38999938964844,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 108.01,
-      "pct_from_30w": 14.63,
-      "status": "Entry",
-      "industry_score": 71
-    },
-    {
-      "ticker": "HLT",
-      "name": "Hilton Worldwide Holdings Inc.",
-      "rs": 89,
-      "industry": "Hospitality & Leisure",
-      "sector": "Consumer Discretionary",
-      "price": 375.1600036621094,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.6,
-      "pct_from_30w": 12.13,
-      "status": "Entry",
-      "industry_score": 66
-    },
-    {
-      "ticker": "MSCI",
-      "name": "MSCI Inc.",
-      "rs": 88,
-      "industry": "Capital Markets",
-      "sector": "Financials",
-      "price": 665.2000122070312,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.68,
-      "pct_from_30w": 13.18,
-      "status": "Entry",
-      "industry_score": 44
-    },
-    {
-      "ticker": "RYTM",
-      "name": "Rhythm Pharmaceuticals, Inc.",
-      "rs": 88,
-      "industry": "Biotechnology",
-      "sector": "Health Care",
-      "price": 121.72000122070312,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.47,
-      "pct_from_30w": 19.2,
-      "status": "Entry",
-      "industry_score": 43
-    },
-    {
-      "ticker": "IBM",
-      "name": "International Business Machines Corporation",
-      "rs": 87,
-      "industry": "IT Services",
-      "sector": "Information Technology",
-      "price": 286.19000244140625,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 105.76,
-      "pct_from_30w": 17.39,
-      "status": "Entry",
-      "industry_score": 74
-    },
-    {
-      "ticker": "OUT",
-      "name": "Outfront Media Inc. (REIT)",
-      "rs": 87,
-      "industry": "Specialty REITs",
-      "sector": "Real Estate",
-      "price": 33.939998626708984,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 102.23,
-      "pct_from_30w": 10.89,
-      "status": "Entry",
-      "industry_score": 57
-    },
-    {
-      "ticker": "DUOL",
-      "name": "Duolingo Inc.",
-      "rs": 86,
-      "industry": "Software",
-      "sector": "Information Technology",
-      "price": 165.64999389648438,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.21,
-      "pct_from_30w": 21.55,
-      "status": "Entry",
-      "industry_score": 60
-    },
-    {
-      "ticker": "VRSK",
-      "name": "Verisk Analytics, Inc.",
-      "rs": 86,
-      "industry": "Professional Services",
-      "sector": "Industrials",
-      "price": 210.89999389648438,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 101.48,
-      "pct_from_30w": 13.1,
-      "status": "Entry",
-      "industry_score": 63
-    },
-    {
-      "ticker": "BR",
-      "name": "Broadridge Financial Solutions, Inc.",
-      "rs": 85,
-      "industry": "IT Services",
-      "sector": "Information Technology",
-      "price": 196.5399932861328,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 102.13,
-      "pct_from_30w": 20.12,
-      "status": "Entry",
-      "industry_score": 74
-    },
-    {
-      "ticker": "CRE",
-      "name": "Cre8 Enterprise Ltd",
-      "rs": 85,
-      "industry": "Specialty Business Services",
-      "sector": "Industrials",
-      "price": 3.319999933242798,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 110.67,
-      "pct_from_30w": 20.9,
-      "status": "Entry",
-      "industry_score": 70
-    },
-    {
-      "ticker": "EL",
-      "name": "The Estee Lauder Companies Inc.",
-      "rs": 85,
-      "industry": "Personal Care",
-      "sector": "Consumer Staples",
-      "price": 115.18000030517578,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 101.01,
-      "pct_from_30w": 22.39,
-      "status": "Entry",
-      "industry_score": 75
-    },
-    {
-      "ticker": "ICE",
-      "name": "Intercontinental Exchange, Inc.",
-      "rs": 84,
-      "industry": "Capital Markets",
-      "sector": "Financials",
-      "price": 181.10000610351562,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 101.45,
-      "pct_from_30w": 17.55,
-      "status": "Entry",
-      "industry_score": 44
-    },
-    {
-      "ticker": "PRMB",
-      "name": "Primo Brands Corporation",
-      "rs": 84,
-      "industry": "Beverages",
-      "sector": "Consumer Staples",
-      "price": 24.1200008392334,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.71,
-      "pct_from_30w": 7.48,
-      "status": "Entry",
-      "industry_score": 77
-    },
-    {
-      "ticker": "PTRN",
-      "name": "Pattern Group Inc.",
-      "rs": 84,
-      "industry": "Software",
-      "sector": "Information Technology",
-      "price": 22.799999237060547,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.31,
-      "pct_from_30w": 11.31,
-      "status": "Entry",
-      "industry_score": 60
-    },
-    {
-      "ticker": "CSTL",
-      "name": "Castle Biosciences, Inc.",
-      "rs": 83,
-      "industry": "Biotechnology",
-      "sector": "Health Care",
-      "price": 37.310001373291016,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.4,
-      "pct_from_30w": 27.36,
-      "status": "Entry",
-      "industry_score": 43
-    },
-    {
-      "ticker": "EVC",
-      "name": "Entravision Communications Corporation Class A",
-      "rs": 83,
-      "industry": "Media",
-      "sector": "Communication Services",
-      "price": 9.5600004196167,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.95,
-      "pct_from_30w": 5.94,
-      "status": "Entry",
-      "industry_score": 61
-    },
-    {
-      "ticker": "PK",
-      "name": "Park Hotels & Resorts, Inc.",
-      "rs": 83,
-      "industry": "Hotel REITs",
-      "sector": "Real Estate",
-      "price": 17.3700008392334,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.93,
-      "pct_from_30w": 17.81,
-      "status": "Entry",
-      "industry_score": 87
-    },
-    {
-      "ticker": "WTW",
-      "name": "Willis Towers Watson Public Limited Co",
-      "rs": 83,
-      "industry": "Insurance Brokers",
-      "sector": "Financial",
-      "price": 360.07000732421875,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.06,
-      "pct_from_30w": 18.01,
-      "status": "Entry",
-      "industry_score": 75
-    },
-    {
-      "ticker": "ZTS",
-      "name": "Zoetis Inc.",
-      "rs": 83,
-      "industry": "Pharmaceuticals",
-      "sector": "Health Care",
-      "price": 83.9800033569336,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.19,
-      "pct_from_30w": 9.89,
-      "status": "Entry",
-      "industry_score": 64
-    },
-    {
-      "ticker": "MITK",
-      "name": "Mitek Systems, Inc.",
-      "rs": 82,
-      "industry": "Software",
-      "sector": "Information Technology",
-      "price": 19.770000457763672,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 103.51,
-      "pct_from_30w": 12.29,
-      "status": "Entry",
-      "industry_score": 60
-    },
-    {
-      "ticker": "ULS",
-      "name": "UL Solutions Inc.",
-      "rs": 82,
-      "industry": "Professional Services",
-      "sector": "Industrials",
-      "price": 83.41000366210938,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 101.01,
-      "pct_from_30w": 1.84,
-      "status": "Entry",
-      "industry_score": 63
-    },
-    {
-      "ticker": "LYV",
-      "name": "Live Nation Entertainment, Inc.",
-      "rs": 81,
-      "industry": "Entertainment",
-      "sector": "Communication Services",
-      "price": 192.35000610351562,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.37,
-      "pct_from_30w": 9.66,
-      "status": "Entry",
-      "industry_score": 74
-    },
-    {
-      "ticker": "PDD",
-      "name": "PDD Holdings Inc ADR",
-      "rs": 81,
-      "industry": "Internet Retail",
-      "sector": "Consumer Cyclical",
-      "price": 89.1500015258789,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.81,
-      "pct_from_30w": 6.94,
-      "status": "Entry",
-      "industry_score": 49
-    },
-    {
-      "ticker": "RKT",
-      "name": "Rocket Companies, Inc.",
-      "rs": 81,
-      "industry": "Mortgage Finance",
-      "sector": "Financials",
-      "price": 15.260000228881836,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.26,
-      "pct_from_30w": 12.59,
-      "status": "Entry",
-      "industry_score": 48
-    },
-    {
-      "ticker": "VCTR",
-      "name": "Victory Capital Holdings, Inc.",
-      "rs": 81,
-      "industry": "Capital Markets",
-      "sector": "Financials",
-      "price": 126.66000366210938,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 101.12,
-      "pct_from_30w": 21.97,
-      "status": "Entry",
-      "industry_score": 44
-    },
-    {
-      "ticker": "CMCSA",
-      "name": "Comcast Corporation",
-      "rs": 80,
-      "industry": "Entertainment",
-      "sector": "Communication Services",
-      "price": 27.309999465942383,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 104.72,
-      "pct_from_30w": 14.92,
-      "status": "Entry",
-      "industry_score": 74
-    },
-    {
-      "ticker": "COR",
-      "name": "Cencora, Inc.",
-      "rs": 80,
-      "industry": "Health Care Providers",
-      "sector": "Health Care",
-      "price": 363.3599853515625,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 101.21,
-      "pct_from_30w": 16.63,
-      "status": "Entry",
-      "industry_score": 60
-    },
-    {
-      "ticker": "TTWO",
-      "name": "Take-Two Interactive Software, Inc.",
-      "rs": 80,
-      "industry": "Entertainment",
-      "sector": "Communication Services",
-      "price": 237.24000549316406,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 102.09,
-      "pct_from_30w": 5.54,
-      "status": "Entry",
-      "industry_score": 74
-    },
-    {
-      "ticker": "BEKE",
-      "name": "KE Holdings Inc ADR",
-      "rs": 79,
-      "industry": "Real Estate Services",
-      "sector": "Real Estate",
-      "price": 18.899999618530273,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.27,
-      "pct_from_30w": 11.06,
-      "status": "Entry",
-      "industry_score": 50
-    },
-    {
-      "ticker": "PACS",
-      "name": "PACS Group Inc.",
-      "rs": 79,
-      "industry": "Health Care Providers",
-      "sector": "Health Care",
-      "price": 49.86000061035156,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.14,
-      "pct_from_30w": 14.44,
-      "status": "Entry",
-      "industry_score": 60
-    },
-    {
-      "ticker": "YMM",
-      "name": "Full Truck Alliance Co Ltd ADR",
-      "rs": 79,
-      "industry": "Software - Application",
-      "sector": "Technology",
-      "price": 9.1899995803833,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.33,
-      "pct_from_30w": 7.32,
-      "status": "Entry",
-      "industry_score": 48
-    },
-    {
-      "ticker": "GEN",
-      "name": "Gen Digital Inc.",
-      "rs": 78,
-      "industry": "Software",
-      "sector": "Information Technology",
-      "price": 32.810001373291016,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 101.67,
-      "pct_from_30w": 22.14,
-      "status": "Entry",
-      "industry_score": 60
-    },
-    {
-      "ticker": "MOD",
-      "name": "Modine Manufacturing Company",
-      "rs": 77,
-      "industry": "Auto Parts",
-      "sector": "Consumer Discretionary",
-      "price": 204.57000732421875,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 103.28,
-      "pct_from_30w": 1.82,
-      "status": "Entry",
-      "industry_score": 30
-    },
-    {
-      "ticker": "NYT",
-      "name": "New York Times Company Class A",
-      "rs": 77,
-      "industry": "Media",
-      "sector": "Communication Services",
-      "price": 72.95999908447266,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.01,
-      "pct_from_30w": 4.03,
-      "status": "Entry",
-      "industry_score": 61
-    },
-    {
-      "ticker": "CMBT",
-      "name": "CMB.Tech NV",
-      "rs": 74,
-      "industry": "Oil & Gas Midstream",
-      "sector": "Energy",
-      "price": 20.110000610351562,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.98,
-      "pct_from_30w": 22.16,
-      "status": "Entry",
-      "industry_score": 65
-    },
-    {
-      "ticker": "HSY",
-      "name": "The Hershey Company",
-      "rs": 74,
-      "industry": "Food Products",
-      "sector": "Consumer Staples",
-      "price": 183.55999755859375,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.43,
-      "pct_from_30w": 4.99,
-      "status": "Entry",
-      "industry_score": 52
-    },
-    {
-      "ticker": "PBA",
-      "name": "Pembina Pipeline Corp",
-      "rs": 73,
-      "industry": "Oil & Gas Midstream",
-      "sector": "Energy",
-      "price": 52.02000045776367,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.29,
-      "pct_from_30w": 8.07,
-      "status": "Entry",
-      "industry_score": 65
-    },
-    {
-      "ticker": "ARMK",
-      "name": "Aramark",
-      "rs": 72,
-      "industry": "Hospitality & Leisure",
-      "sector": "Consumer Discretionary",
-      "price": 60.540000915527344,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.05,
-      "pct_from_30w": 8.85,
-      "status": "Entry",
-      "industry_score": 66
-    },
-    {
-      "ticker": "GSAT",
-      "name": "Globalstar, Inc.",
-      "rs": 72,
-      "industry": "Fixed & Integrated Telecom",
-      "sector": "Communication Services",
-      "price": 86.75,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.16,
-      "pct_from_30w": 5.02,
-      "status": "Entry",
-      "industry_score": 42
-    },
-    {
-      "ticker": "FLOC",
-      "name": "Flowco Holdings Inc.",
-      "rs": 71,
-      "industry": "Oilfield Services & Equipment",
-      "sector": "Energy",
-      "price": 22.219999313354492,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.73,
-      "pct_from_30w": 4.59,
-      "status": "Entry",
-      "industry_score": 30
-    },
-    {
-      "ticker": "OC",
-      "name": "Owens Corning",
-      "rs": 66,
-      "industry": "Building Products",
-      "sector": "Industrials",
-      "price": 131.22000122070312,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 105.61,
-      "pct_from_30w": 2.27,
-      "status": "Entry",
-      "industry_score": 65
-    },
-    {
-      "ticker": "IHS",
-      "name": "IHS Holding Ltd",
-      "rs": 62,
-      "industry": "Real Estate Services",
-      "sector": "Real Estate",
-      "price": 8.479999542236328,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.24,
-      "pct_from_30w": 1.54,
-      "status": "Entry",
-      "industry_score": 50
-    },
-    {
-      "ticker": "MPLX",
-      "name": "MPLX Lp",
-      "rs": 62,
-      "industry": "Oil, Gas & Fuels",
-      "sector": "Energy",
-      "price": 59.09000015258789,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 100.37,
-      "pct_from_30w": 5.33,
+      "breakout_pct": 1730.77,
+      "pct_from_30w": 468.18,
       "status": "Entry",
       "industry_score": 41
     },
     {
-      "ticker": "RUSHA",
-      "name": "Rush Enterprises, Inc.",
-      "rs": 60,
-      "industry": "Specialty Retail",
-      "sector": "Consumer Discretionary",
-      "price": 48.83000183105469,
+      "ticker": "XHG",
+      "name": "XChange Tec.Inc ADR",
+      "rs": 100,
+      "industry": "Insurance Brokers",
+      "sector": "Financial",
+      "price": 7.920000076293945,
       "stage2_entry": true,
       "stage2_active": true,
-      "breakout_pct": 100.13,
-      "pct_from_30w": 2.28,
+      "breakout_pct": 194.59,
+      "pct_from_30w": 260.24,
+      "status": "Entry",
+      "industry_score": 79
+    },
+    {
+      "ticker": "BNAI",
+      "name": "Brand Engagement Network Inc.",
+      "rs": 99,
+      "industry": "Software",
+      "sector": "Information Technology",
+      "price": 16.959999084472656,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 136.12,
+      "pct_from_30w": 44.47,
+      "status": "Entry",
+      "industry_score": 59
+    },
+    {
+      "ticker": "BRZE",
+      "name": "Braze Inc.",
+      "rs": 99,
+      "industry": "Software",
+      "sector": "Information Technology",
+      "price": 46.709999084472656,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 100.15,
+      "pct_from_30w": 53.71,
+      "status": "Entry",
+      "industry_score": 59
+    },
+    {
+      "ticker": "UPBD",
+      "name": "Upbound Group Inc.",
+      "rs": 99,
+      "industry": "Specialty Retail",
+      "sector": "Consumer Discretionary",
+      "price": 30.65999984741211,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 101.15,
+      "pct_from_30w": 56.2,
       "status": "Entry",
       "industry_score": 61
     },
     {
-      "ticker": "ATI",
-      "name": "ATI Inc.",
-      "rs": 59,
-      "industry": "Mining & Metals",
-      "sector": "Materials",
-      "price": 203.75,
+      "ticker": "DTSS",
+      "name": "Datasea Intelligent Technology Ltd",
+      "rs": 98,
+      "industry": "Software - Infrastructure",
+      "sector": "Technology",
+      "price": 1.1399999856948853,
       "stage2_entry": true,
       "stage2_active": true,
-      "breakout_pct": 100.72,
-      "pct_from_30w": 7.73,
+      "breakout_pct": 129.25,
+      "pct_from_30w": 58.53,
       "status": "Entry",
-      "industry_score": 29
+      "industry_score": 34
     },
     {
-      "ticker": "SOBO",
-      "name": "South Bow Corp",
-      "rs": 58,
-      "industry": "Oil & Gas Midstream",
-      "sector": "Energy",
-      "price": 35.970001220703125,
+      "ticker": "NAVN",
+      "name": "Navan Inc.",
+      "rs": 98,
+      "industry": "Software",
+      "sector": "Information Technology",
+      "price": 33.84000015258789,
       "stage2_entry": true,
       "stage2_active": true,
-      "breakout_pct": 100.03,
-      "pct_from_30w": 2.06,
+      "breakout_pct": 113.82,
+      "pct_from_30w": 38.12,
       "status": "Entry",
-      "industry_score": 65
+      "industry_score": 59
+    },
+    {
+      "ticker": "AMC",
+      "name": "AMC Entertainment Holdings, Inc.",
+      "rs": 97,
+      "industry": "Hospitality & Leisure",
+      "sector": "Consumer Discretionary",
+      "price": 3.569999933242798,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 108.51,
+      "pct_from_30w": 41.97,
+      "status": "Entry",
+      "industry_score": 66
+    },
+    {
+      "ticker": "KNSA",
+      "name": "Kiniksa Pharmaceuticals International Plc",
+      "rs": 97,
+      "industry": "Drug Manufacturers - Specialty & Generic",
+      "sector": "Healthcare",
+      "price": 110.88999938964844,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 101.82,
+      "pct_from_30w": 50.01,
+      "status": "Entry",
+      "industry_score": 67
+    },
+    {
+      "ticker": "BIIB",
+      "name": "Biogen Inc.",
+      "rs": 96,
+      "industry": "Pharmaceuticals",
+      "sector": "Health Care",
+      "price": 302.1499938964844,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 100.2,
+      "pct_from_30w": 36.29,
+      "status": "Entry",
+      "industry_score": 64
+    },
+    {
+      "ticker": "SWIM",
+      "name": "Latham Group, Inc.",
+      "rs": 96,
+      "industry": "Building Products",
+      "sector": "Industrials",
+      "price": 8.960000038146973,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 100.34,
+      "pct_from_30w": 37.13,
+      "status": "Entry",
+      "industry_score": 68
+    },
+    {
+      "ticker": "CCL",
+      "name": "Carnival Corporation & plc",
+      "rs": 94,
+      "industry": "Hospitality & Leisure",
+      "sector": "Consumer Discretionary",
+      "price": 29.799999237060547,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 100.74,
+      "pct_from_30w": 11.92,
+      "status": "Entry",
+      "industry_score": 66
+    },
+    {
+      "ticker": "HAS",
+      "name": "Hasbro, Inc.",
+      "rs": 94,
+      "industry": "Leisure Products",
+      "sector": "Consumer Discretionary",
+      "price": 120.19999694824219,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 100.3,
+      "pct_from_30w": 27.22,
+      "status": "Entry",
+      "industry_score": 66
+    },
+    {
+      "ticker": "MBX",
+      "name": "MBX Biosciences Inc.",
+      "rs": 94,
+      "industry": "Biotechnology",
+      "sector": "Health Care",
+      "price": 80.37999725341797,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 127.77,
+      "pct_from_30w": 49.53,
+      "status": "Entry",
+      "industry_score": 44
+    },
+    {
+      "ticker": "OLLI",
+      "name": "Ollie's Bargain Outlet Holdings Inc",
+      "rs": 94,
+      "industry": "General & Online Retail",
+      "sector": "Consumer Discretionary",
+      "price": 96.43000030517578,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 101.76,
+      "pct_from_30w": 19.59,
+      "status": "Entry",
+      "industry_score": 67
+    },
+    {
+      "ticker": "NCLH",
+      "name": "Norwegian Cruise Line Holdings Ltd.",
+      "rs": 93,
+      "industry": "Hospitality & Leisure",
+      "sector": "Consumer Discretionary",
+      "price": 19.06999969482422,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 102.31,
+      "pct_from_30w": 9.19,
+      "status": "Entry",
+      "industry_score": 66
+    },
+    {
+      "ticker": "TME",
+      "name": "Tencent Music Entertainment Group ADR",
+      "rs": 93,
+      "industry": "Internet Content & Information",
+      "sector": "Communication Services",
+      "price": 10.220000267028809,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 101.19,
+      "pct_from_30w": 16.11,
+      "status": "Entry",
+      "industry_score": 41
+    },
+    {
+      "ticker": "U",
+      "name": "Unity Software Inc.",
+      "rs": 92,
+      "industry": "Software",
+      "sector": "Information Technology",
+      "price": 54.150001525878906,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 102.54,
+      "pct_from_30w": 41.06,
+      "status": "Entry",
+      "industry_score": 59
+    },
+    {
+      "ticker": "AER",
+      "name": "Aercap Holdings NV",
+      "rs": 91,
+      "industry": "Rental & Leasing Services",
+      "sector": "Industrials",
+      "price": 177.5500030517578,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 100.31,
+      "pct_from_30w": 18.52,
+      "status": "Entry",
+      "industry_score": null
+    },
+    {
+      "ticker": "SNY",
+      "name": "Sanofi ADR",
+      "rs": 91,
+      "industry": "Drug Manufacturers - General",
+      "sector": "Healthcare",
+      "price": 53.970001220703125,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 100.37,
+      "pct_from_30w": 22.01,
+      "status": "Entry",
+      "industry_score": 72
+    },
+    {
+      "ticker": "CHWY",
+      "name": "Chewy, Inc.",
+      "rs": 90,
+      "industry": "General & Online Retail",
+      "sector": "Consumer Discretionary",
+      "price": 26.3799991607666,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 116.93,
+      "pct_from_30w": 25.61,
+      "status": "Entry",
+      "industry_score": 67
+    },
+    {
+      "ticker": "GPGI",
+      "name": "GPGI Inc.",
+      "rs": 90,
+      "industry": "Machinery",
+      "sector": "Industrials",
+      "price": 16.149999618530273,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 101.13,
+      "pct_from_30w": 20.78,
+      "status": "Entry",
+      "industry_score": 54
+    },
+    {
+      "ticker": "SARO",
+      "name": "StandardAero Inc.",
+      "rs": 90,
+      "industry": "Aerospace & Defense",
+      "sector": "Industrials",
+      "price": 29.6200008392334,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 100.24,
+      "pct_from_30w": 13.9,
+      "status": "Entry",
+      "industry_score": 44
+    },
+    {
+      "ticker": "MIR",
+      "name": "Mirion Technologies Inc.",
+      "rs": 89,
+      "industry": "Electronic Components & Instruments",
+      "sector": "Information Technology",
+      "price": 19.530000686645508,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 101.61,
+      "pct_from_30w": 17.02,
+      "status": "Entry",
+      "industry_score": 37
+    },
+    {
+      "ticker": "PLX",
+      "name": "Protalix BioTherapeutics Inc",
+      "rs": 89,
+      "industry": "Biotechnology",
+      "sector": "Healthcare",
+      "price": 3.359999895095825,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 100.3,
+      "pct_from_30w": 33.7,
+      "status": "Entry",
+      "industry_score": 44
+    },
+    {
+      "ticker": "VIK",
+      "name": "Viking Holdings Ltd",
+      "rs": 88,
+      "industry": "Travel Services",
+      "sector": "Consumer Cyclical",
+      "price": 103.11000061035156,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 101.32,
+      "pct_from_30w": 12.36,
+      "status": "Entry",
+      "industry_score": 78
+    },
+    {
+      "ticker": "BEAM",
+      "name": "Beam Therapeutics Inc.",
+      "rs": 87,
+      "industry": "Biotechnology",
+      "sector": "Health Care",
+      "price": 29.489999771118164,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 106.19,
+      "pct_from_30w": 7.16,
+      "status": "Entry",
+      "industry_score": 44
+    },
+    {
+      "ticker": "IR",
+      "name": "Ingersoll Rand Inc.",
+      "rs": 87,
+      "industry": "Machinery",
+      "sector": "Industrials",
+      "price": 88.0999984741211,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 100.26,
+      "pct_from_30w": 12.03,
+      "status": "Entry",
+      "industry_score": 54
+    },
+    {
+      "ticker": "MMM",
+      "name": "3M Company",
+      "rs": 85,
+      "industry": "Conglomerates",
+      "sector": "Industrials",
+      "price": 192.72999572753906,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 100.36,
+      "pct_from_30w": 14.77,
+      "status": "Entry",
+      "industry_score": 60
+    },
+    {
+      "ticker": "PFGC",
+      "name": "Performance Food Group Company",
+      "rs": 85,
+      "industry": "Grocery & Drug Retail",
+      "sector": "Consumer Staples",
+      "price": 112.04000091552734,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 100.31,
+      "pct_from_30w": 8.37,
+      "status": "Entry",
+      "industry_score": 70
+    },
+    {
+      "ticker": "PLBY",
+      "name": "Playboy, Inc.",
+      "rs": 85,
+      "industry": "Hospitality & Leisure",
+      "sector": "Consumer Discretionary",
+      "price": 1.3600000143051147,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 104.62,
+      "pct_from_30w": 12.23,
+      "status": "Entry",
+      "industry_score": 66
+    },
+    {
+      "ticker": "URI",
+      "name": "United Rentals, Inc.",
+      "rs": 85,
+      "industry": "Industrial Distribution & Rental",
+      "sector": "Industrials",
+      "price": 1168.469970703125,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 100.04,
+      "pct_from_30w": 9.89,
+      "status": "Entry",
+      "industry_score": 67
+    },
+    {
+      "ticker": "YUM",
+      "name": "Yum! Brands, Inc.",
+      "rs": 85,
+      "industry": "Hospitality & Leisure",
+      "sector": "Consumer Discretionary",
+      "price": 169.13999938964844,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 100.32,
+      "pct_from_30w": 11.75,
+      "status": "Entry",
+      "industry_score": 66
+    },
+    {
+      "ticker": "HON",
+      "name": "Honeywell International Inc.",
+      "rs": 84,
+      "industry": "Conglomerates",
+      "sector": "Industrials",
+      "price": 235.8300018310547,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 101.33,
+      "pct_from_30w": 5.21,
+      "status": "Entry",
+      "industry_score": 60
+    },
+    {
+      "ticker": "TPC",
+      "name": "Tutor Perini Corporation",
+      "rs": 83,
+      "industry": "Construction & Engineering",
+      "sector": "Industrials",
+      "price": 99.69999694824219,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 101.02,
+      "pct_from_30w": 18.77,
+      "status": "Entry",
+      "industry_score": 46
+    },
+    {
+      "ticker": "FER",
+      "name": "Ferrovial N. V",
+      "rs": 80,
+      "industry": "Engineering & Construction",
+      "sector": "Industrials",
+      "price": 61.77000045776367,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 100.15,
+      "pct_from_30w": 2.49,
+      "status": "Entry",
+      "industry_score": 41
+    },
+    {
+      "ticker": "CMG",
+      "name": "Chipotle Mexican Grill, Inc.",
+      "rs": 79,
+      "industry": "Hospitality & Leisure",
+      "sector": "Consumer Discretionary",
+      "price": 40.79999923706055,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 105.56,
+      "pct_from_30w": 20.89,
+      "status": "Entry",
+      "industry_score": 66
+    },
+    {
+      "ticker": "CSCO",
+      "name": "Cisco Systems, Inc.",
+      "rs": 79,
+      "industry": "Networking & Communications Equipment",
+      "sector": "Information Technology",
+      "price": 120.56999969482422,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 101.84,
+      "pct_from_30w": 8.75,
+      "status": "Entry",
+      "industry_score": 46
+    },
+    {
+      "ticker": "COMP",
+      "name": "Compass, Inc.",
+      "rs": 78,
+      "industry": "Software",
+      "sector": "Information Technology",
+      "price": 11.329999923706055,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 102.53,
+      "pct_from_30w": 10.01,
+      "status": "Entry",
+      "industry_score": 59
+    },
+    {
+      "ticker": "SPNT",
+      "name": "SiriusPoint Ltd",
+      "rs": 78,
+      "industry": "Insurance - Reinsurance",
+      "sector": "Financial",
+      "price": 27.239999771118164,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 100.93,
+      "pct_from_30w": 11.14,
+      "status": "Entry",
+      "industry_score": null
+    },
+    {
+      "ticker": "WWD",
+      "name": "Woodward, Inc.",
+      "rs": 77,
+      "industry": "Aerospace & Defense",
+      "sector": "Industrials",
+      "price": 368.7200012207031,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 100.79,
+      "pct_from_30w": 3.49,
+      "status": "Entry",
+      "industry_score": 44
+    },
+    {
+      "ticker": "XPO",
+      "name": "XPO, Inc.",
+      "rs": 77,
+      "industry": "Rail & Road Transport",
+      "sector": "Industrials",
+      "price": 203.22000122070312,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 101.25,
+      "pct_from_30w": 3.51,
+      "status": "Entry",
+      "industry_score": 58
+    },
+    {
+      "ticker": "EYE",
+      "name": "National Vision Holdings, Inc.",
+      "rs": 76,
+      "industry": "Specialty Retail",
+      "sector": "Consumer Discretionary",
+      "price": 18.860000610351562,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 100.8,
+      "pct_from_30w": 4.36,
+      "status": "Entry",
+      "industry_score": 61
+    },
+    {
+      "ticker": "MOH",
+      "name": "Molina Healthcare, Inc.",
+      "rs": 76,
+      "industry": "Health Care Providers",
+      "sector": "Health Care",
+      "price": 220.0800018310547,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 102.29,
+      "pct_from_30w": 8.43,
+      "status": "Entry",
+      "industry_score": 59
+    },
+    {
+      "ticker": "TS",
+      "name": "Tenaris SA ADR",
+      "rs": 75,
+      "industry": "Oil & Gas Equipment & Services",
+      "sector": "Energy",
+      "price": 61.08000183105469,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 101.88,
+      "pct_from_30w": 8.56,
+      "status": "Entry",
+      "industry_score": 45
+    },
+    {
+      "ticker": "GEO",
+      "name": "The GEO Group, Inc.",
+      "rs": 74,
+      "industry": "Commercial Services",
+      "sector": "Industrials",
+      "price": 34.310001373291016,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 100.18,
+      "pct_from_30w": 15.69,
+      "status": "Entry",
+      "industry_score": 68
+    },
+    {
+      "ticker": "MMYT",
+      "name": "MakeMyTrip Ltd",
+      "rs": 73,
+      "industry": "Travel Services",
+      "sector": "Consumer Cyclical",
+      "price": 53.02000045776367,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 100.55,
+      "pct_from_30w": 5.13,
+      "status": "Entry",
+      "industry_score": 78
+    },
+    {
+      "ticker": "GD",
+      "name": "General Dynamics Corporation",
+      "rs": 72,
+      "industry": "Aerospace & Defense",
+      "sector": "Industrials",
+      "price": 379.4200134277344,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 100.61,
+      "pct_from_30w": 5.87,
+      "status": "Entry",
+      "industry_score": 44
+    },
+    {
+      "ticker": "GE",
+      "name": "GE Aerospace",
+      "rs": 71,
+      "industry": "Aerospace & Defense",
+      "sector": "Industrials",
+      "price": 346.1199951171875,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 102.76,
+      "pct_from_30w": 4.26,
+      "status": "Entry",
+      "industry_score": 44
+    },
+    {
+      "ticker": "NUS",
+      "name": "Nu Skin Enterprises, Inc. Class A",
+      "rs": 71,
+      "industry": "Personal Care",
+      "sector": "Consumer Staples",
+      "price": 5.159999847412109,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 101.87,
+      "pct_from_30w": 7.37,
+      "status": "Entry",
+      "industry_score": 81
+    },
+    {
+      "ticker": "RGLD",
+      "name": "Royal Gold, Inc.",
+      "rs": 71,
+      "industry": "Mining & Metals",
+      "sector": "Materials",
+      "price": 271.239990234375,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 101.43,
+      "pct_from_30w": 17.66,
+      "status": "Entry",
+      "industry_score": 32
+    },
+    {
+      "ticker": "VOR",
+      "name": "Vor Biopharma Inc.",
+      "rs": 71,
+      "industry": "Biotechnology",
+      "sector": "Health Care",
+      "price": 23.93000030517578,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 104.77,
+      "pct_from_30w": 24.34,
+      "status": "Entry",
+      "industry_score": 44
+    },
+    {
+      "ticker": "VNO",
+      "name": "Vornado Realty Trust",
+      "rs": 69,
+      "industry": "Diversified REITs",
+      "sector": "Real Estate",
+      "price": 36.33000183105469,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 101.42,
+      "pct_from_30w": 0.48,
+      "status": "Entry",
+      "industry_score": 53
+    },
+    {
+      "ticker": "FNV",
+      "name": "Franco-Nevada Corp",
+      "rs": 68,
+      "industry": "Gold",
+      "sector": "Basic Materials",
+      "price": 271.6700134277344,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 100.96,
+      "pct_from_30w": 15.23,
+      "status": "Entry",
+      "industry_score": 35
+    },
+    {
+      "ticker": "GRND",
+      "name": "Grindr Inc.",
+      "rs": 66,
+      "industry": "Internet Media & Services",
+      "sector": "Communication Services",
+      "price": 15.880000114440918,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 100.7,
+      "pct_from_30w": 9.64,
+      "status": "Entry",
+      "industry_score": 46
+    },
+    {
+      "ticker": "TXNM",
+      "name": "TXNM Energy Inc.",
+      "rs": 66,
+      "industry": "Electric Utilities",
+      "sector": "Utilities",
+      "price": 59.459999084472656,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 100.27,
+      "pct_from_30w": 3.09,
+      "status": "Entry",
+      "industry_score": 61
+    },
+    {
+      "ticker": "DCI",
+      "name": "Donaldson Company, Inc.",
+      "rs": 65,
+      "industry": "Machinery",
+      "sector": "Industrials",
+      "price": 90.20999908447266,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 101.3,
+      "pct_from_30w": 3.16,
+      "status": "Entry",
+      "industry_score": 54
+    },
+    {
+      "ticker": "PTGX",
+      "name": "Protagonist Therapeutics, Inc.",
+      "rs": 65,
+      "industry": "Biotechnology",
+      "sector": "Health Care",
+      "price": 149.33999633789062,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 102.13,
+      "pct_from_30w": 13.17,
+      "status": "Entry",
+      "industry_score": 44
+    },
+    {
+      "ticker": "CBRE",
+      "name": "CBRE Group, Inc. Class A",
+      "rs": 63,
+      "industry": "Real Estate Development & Services",
+      "sector": "Real Estate",
+      "price": 140.47000122070312,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 100.48,
+      "pct_from_30w": 2.51,
+      "status": "Entry",
+      "industry_score": 44
+    },
+    {
+      "ticker": "VIRT",
+      "name": "Virtu Financial, Inc.",
+      "rs": 63,
+      "industry": "Capital Markets",
+      "sector": "Financials",
+      "price": 62.59000015258789,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 102.64,
+      "pct_from_30w": 8.07,
+      "status": "Entry",
+      "industry_score": 43
+    },
+    {
+      "ticker": "DMRA",
+      "name": "Damora Therapeutics Inc.",
+      "rs": 59,
+      "industry": "Biotechnology",
+      "sector": "Health Care",
+      "price": 26.719999313354492,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 101.37,
+      "pct_from_30w": 5.91,
+      "status": "Entry",
+      "industry_score": 44
     }
   ]
 }
