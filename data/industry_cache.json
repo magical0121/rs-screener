@@ -389,6 +389,11 @@
 "name": "American Coastal Insurance Corp",
 "sector": "Financial"
 },
+"ACIU": {
+"industry": "Healthcare",
+"name": "AC Immune SA",
+"sector": "Healthcare"
+},
 "ACIW": {
 "industry": "Software",
 "name": "ACI Worldwide, Inc.",
@@ -3266,6 +3271,11 @@
 "industry": "Biotechnology",
 "name": "Aura Biosciences Inc. Common Stock",
 "sector": "Health Care"
+},
+"AURE": {
+"industry": "Financial",
+"name": "Aurelion Inc",
+"sector": "Financial"
 },
 "AUROW": {
 "industry": "Software",
@@ -25889,6 +25899,10 @@
 "name": "Passage Bio, Inc.",
 "sector": "Health Care"
 },
+"PASW": {
+"industry": "Consumer Cyclical",
+"sector": "Consumer Cyclical"
+},
 "PATH": {
 "industry": "Software",
 "name": "UiPath, Inc. Class A",
@@ -37457,6 +37471,11 @@
 "industry": "Software",
 "name": "XTI Aerospace Inc. Common Stock",
 "sector": "Information Technology"
+},
+"XTLB": {
+"industry": "Healthcare",
+"name": "X.T.L. Biopharmaceuticals Ltd ADR",
+"sector": "Healthcare"
 },
 "XTNT": {
 "industry": "Health Care Technology",
