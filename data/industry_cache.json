@@ -8179,6 +8179,11 @@
 "name": "Traeger Inc. Common Stock",
 "sector": "Industrials"
 },
+"COOT": {
+"industry": "Consumer Defensive",
+"name": "Australian Oilseeds Holdings Limited",
+"sector": "Consumer Defensive"
+},
 "COP": {
 "industry": "Oil, Gas & Consumable Fuels",
 "name": "ConocoPhillips",
@@ -33556,6 +33561,11 @@
 "industry": "Telecom Services",
 "name": "Turkcell Iletisim Hizmetleri A.S ADR",
 "sector": "Communication Services"
+},
+"TKLF": {
+"industry": "Consumer Cyclical",
+"name": "Tokyo Lifestyle Co Ltd ADR",
+"sector": "Consumer Cyclical"
 },
 "TKNO": {
 "industry": "Biotechnology",
