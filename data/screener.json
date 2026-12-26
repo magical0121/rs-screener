@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25 02:55 UTC",
-  "universe_size": 6358,
+  "updated_at": "2026-12-26 02:50 UTC",
+  "universe_size": 6352,
   "liquid_size": 2588,
   "qualified_size": 77,
   "entry_count": 77,
@@ -129,7 +129,7 @@
       "leaders": [
         "WING",
         "PTLO",
-        "SG"
+        "WEN"
       ],
       "count": 61
     },
@@ -265,17 +265,6 @@
       "count": 8
     },
     {
-      "name": "Gas Utilities",
-      "score": 66,
-      "label": "普通",
-      "leaders": [
-        "OGS",
-        "NI",
-        "ATO"
-      ],
-      "count": 7
-    },
-    {
       "name": "Drug Manufacturers - General",
       "score": 66,
       "label": "普通",
@@ -285,6 +274,17 @@
         "NVS"
       ],
       "count": 6
+    },
+    {
+      "name": "Gas Utilities",
+      "score": 65,
+      "label": "普通",
+      "leaders": [
+        "OGS",
+        "NI",
+        "ATO"
+      ],
+      "count": 7
     },
     {
       "name": "Apparel & Luxury Goods",
@@ -429,17 +429,6 @@
       "count": 41
     },
     {
-      "name": "Automobiles",
-      "score": 61,
-      "label": "普通",
-      "leaders": [
-        "CARS",
-        "PII",
-        "HOG"
-      ],
-      "count": 11
-    },
-    {
       "name": "Specialty Business Services",
       "score": 61,
       "label": "普通",
@@ -462,6 +451,17 @@
       "count": 14
     },
     {
+      "name": "Automobiles",
+      "score": 60,
+      "label": "普通",
+      "leaders": [
+        "CARS",
+        "HOG",
+        "PII"
+      ],
+      "count": 11
+    },
+    {
       "name": "Conglomerates",
       "score": 60,
       "label": "普通",
@@ -482,17 +482,6 @@
         "LYFT"
       ],
       "count": 12
-    },
-    {
-      "name": "Pharmaceuticals",
-      "score": 59,
-      "label": "普通",
-      "leaders": [
-        "IRWD",
-        "BIIB",
-        "GRDN"
-      ],
-      "count": 29
     },
     {
       "name": "Professional Services",
@@ -537,6 +526,17 @@
         "RYAAY"
       ],
       "count": 10
+    },
+    {
+      "name": "Pharmaceuticals",
+      "score": 58,
+      "label": "普通",
+      "leaders": [
+        "IRWD",
+        "BIIB",
+        "GRDN"
+      ],
+      "count": 29
     },
     {
       "name": "Building Products & Equipment",
@@ -767,6 +767,17 @@
       "count": 9
     },
     {
+      "name": "Fixed & Integrated Telecom",
+      "score": 52,
+      "label": "弱い",
+      "leaders": [
+        "CHTR",
+        "LILAK",
+        "GOGO"
+      ],
+      "count": 12
+    },
+    {
       "name": "Engineering & Construction",
       "score": 52,
       "label": "弱い",
@@ -796,6 +807,17 @@
         "CSCO"
       ],
       "count": 21
+    },
+    {
+      "name": "Information Technology Services",
+      "score": 50,
+      "label": "弱い",
+      "leaders": [
+        "JZ",
+        "G",
+        "ACN"
+      ],
+      "count": 13
     },
     {
       "name": "Machinery",
@@ -829,17 +851,6 @@
       "count": 22
     },
     {
-      "name": "Fixed & Integrated Telecom",
-      "score": 48,
-      "label": "弱い",
-      "leaders": [
-        "CHTR",
-        "LILAK",
-        "GOGO"
-      ],
-      "count": 13
-    },
-    {
       "name": "Internet Content & Information",
       "score": 48,
       "label": "弱い",
@@ -869,17 +880,6 @@
         "HHH"
       ],
       "count": 11
-    },
-    {
-      "name": "Information Technology Services",
-      "score": 46,
-      "label": "弱い",
-      "leaders": [
-        "G",
-        "ACN",
-        "WIT"
-      ],
-      "count": 12
     },
     {
       "name": "Capital Markets",
@@ -919,8 +919,7 @@
       "label": "弱い",
       "leaders": [
         "MTEK",
-        "RAL",
-        "TEL"
+        "RAL"
       ],
       "count": 7
     },
@@ -1021,15 +1020,6 @@
       "count": 12
     },
     {
-      "name": "Farm Products",
-      "score": 41,
-      "label": "弱い",
-      "leaders": [
-        "DOLE"
-      ],
-      "count": 3
-    },
-    {
       "name": "Software - Infrastructure",
       "score": 40,
       "label": "弱い",
@@ -1039,6 +1029,15 @@
         "CHKP"
       ],
       "count": 17
+    },
+    {
+      "name": "Farm Products",
+      "score": 40,
+      "label": "弱い",
+      "leaders": [
+        "DOLE"
+      ],
+      "count": 3
     },
     {
       "name": "Technology",
@@ -1142,7 +1141,7 @@
     },
     {
       "name": "Banks - Diversified",
-      "score": 34,
+      "score": 33,
       "label": "弱い",
       "leaders": [],
       "count": 13
@@ -1407,7 +1406,7 @@
       "breakout_pct": 100.3,
       "pct_from_30w": 35.28,
       "status": "Entry",
-      "industry_score": 48
+      "industry_score": 52
     },
     {
       "ticker": "FIGS",
@@ -1491,7 +1490,7 @@
       "breakout_pct": 100.96,
       "pct_from_30w": 48.56,
       "status": "Entry",
-      "industry_score": 59
+      "industry_score": 58
     },
     {
       "ticker": "PGNY",
@@ -1603,7 +1602,7 @@
       "breakout_pct": 100.86,
       "pct_from_30w": 33.04,
       "status": "Entry",
-      "industry_score": 59
+      "industry_score": 58
     },
     {
       "ticker": "HNGE",
@@ -1620,20 +1619,6 @@
       "industry_score": 56
     },
     {
-      "ticker": "PUBM",
-      "name": "PubMatic, Inc.",
-      "rs": 94,
-      "industry": "Software",
-      "sector": "Information Technology",
-      "price": 24.850000381469727,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 102.64,
-      "pct_from_30w": 51.05,
-      "status": "Entry",
-      "industry_score": 56
-    },
-    {
       "ticker": "FNKO",
       "name": "Funko, Inc.",
       "rs": 93,
@@ -1646,6 +1631,20 @@
       "pct_from_30w": 19.43,
       "status": "Entry",
       "industry_score": 75
+    },
+    {
+      "ticker": "PUBM",
+      "name": "PubMatic, Inc.",
+      "rs": 93,
+      "industry": "Software",
+      "sector": "Information Technology",
+      "price": 24.850000381469727,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 102.64,
+      "pct_from_30w": 51.05,
+      "status": "Entry",
+      "industry_score": 56
     },
     {
       "ticker": "SIRI",
@@ -1816,20 +1815,6 @@
       "industry_score": 63
     },
     {
-      "ticker": "COKE",
-      "name": "Coca-Cola Consolidated, Inc.",
-      "rs": 85,
-      "industry": "Beverages",
-      "sector": "Consumer Staples",
-      "price": 226.66000366210938,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 101.21,
-      "pct_from_30w": 15.73,
-      "status": "Entry",
-      "industry_score": 72
-    },
-    {
       "ticker": "ZTS",
       "name": "Zoetis Inc.",
       "rs": 85,
@@ -1841,7 +1826,7 @@
       "breakout_pct": 100.63,
       "pct_from_30w": 9.98,
       "status": "Entry",
-      "industry_score": 59
+      "industry_score": 58
     },
     {
       "ticker": "AQN",
@@ -1856,6 +1841,20 @@
       "pct_from_30w": 5.35,
       "status": "Entry",
       "industry_score": null
+    },
+    {
+      "ticker": "COKE",
+      "name": "Coca-Cola Consolidated, Inc.",
+      "rs": 84,
+      "industry": "Beverages",
+      "sector": "Consumer Staples",
+      "price": 226.66000366210938,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 101.21,
+      "pct_from_30w": 15.73,
+      "status": "Entry",
+      "industry_score": 72
     },
     {
       "ticker": "COR",
@@ -2138,20 +2137,6 @@
       "industry_score": 64
     },
     {
-      "ticker": "INVH",
-      "name": "Invitation Homes Inc.",
-      "rs": 68,
-      "industry": "Residential REITs",
-      "sector": "Real Estate",
-      "price": 28.290000915527344,
-      "stage2_entry": true,
-      "stage2_active": true,
-      "breakout_pct": 101.58,
-      "pct_from_30w": 0.51,
-      "status": "Entry",
-      "industry_score": 62
-    },
-    {
       "ticker": "MPLX",
       "name": "MPLX Lp",
       "rs": 68,
@@ -2191,7 +2176,21 @@
       "breakout_pct": 100.08,
       "pct_from_30w": 5.87,
       "status": "Entry",
-      "industry_score": 48
+      "industry_score": 52
+    },
+    {
+      "ticker": "INVH",
+      "name": "Invitation Homes Inc.",
+      "rs": 67,
+      "industry": "Residential REITs",
+      "sector": "Real Estate",
+      "price": 28.290000915527344,
+      "stage2_entry": true,
+      "stage2_active": true,
+      "breakout_pct": 101.58,
+      "pct_from_30w": 0.51,
+      "status": "Entry",
+      "industry_score": 62
     },
     {
       "ticker": "KMX",
@@ -2364,7 +2363,7 @@
     {
       "ticker": "TEL",
       "name": "TE Connectivity plc",
-      "rs": 60,
+      "rs": 59,
       "industry": "Electronic Components",
       "sector": "Technology",
       "price": 220.36000061035156,
